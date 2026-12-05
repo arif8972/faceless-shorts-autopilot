@@ -1,0 +1,54 @@
+name: Meta publish (fallback)
+
+# Direct Meta Graph API publishing for Instagram Reels and Facebook Page videos, used when Zapier can't publish.
+# The Page access token lives only in the encrypted repo secret META_PAGE_TOKEN.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check (verify token) or publish"
+        required: true
+        default: check
+      id:
+        description: "Video id (release tag) to publish"
+        required: false
+      platform:
+        description: "instagram or facebook"
+        required: false
+
+concurrency:
+  group: meta-publish
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  meta:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+      META_PAGE_ID: "1355663054306856"
+      META_IG_ID: "17841454368213049"
+      GRAPH_VERSION: v25.0
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Check token
+        if: inputs.mode == 'check'
+        run: python3 pipeline/meta_publish.py check
+      - name: Publish
+        if: inputs.mode == 'publish'
+        run: |
+          git pull -q origin main
+          python3 pipeline/meta_publish.py publish "${{ inputs.id }}" "${{ inputs.platform }}"
+          git config user.name "autopilot-meta"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add state/published.json
+          if ! git diff --cached --quiet; then
+            git commit -qm "published ${{ inputs.id }} ${{ inputs.platform }} (meta fallback)"
+            for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done
+          fi

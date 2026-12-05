@@ -39,6 +39,15 @@ video, so two unique videos go out daily. An 11:41 PM IST summary run only sends
      the Reel is NOT live, then retry once (this happened on the first test and the retry succeeded).
    - facebook: Zapier `facebook_pages_create_page_video` (FacebookV2CLIAPI, page_video) with
      page=1355663054306856, source=video_url, title, description=caption.
+   - **Fallback to the Meta Graph API (Instagram and Facebook only)**: if a Zapier publish call fails because of the task
+     limit or plan quota, a disconnected/expired Zapier connection, a Zapier outage, rate limiting, or still fails after
+     its one retry, run `bash pipeline/meta_fallback.sh publish <id> <platform>` (GitHub Actions + the encrypted
+     META_PAGE_TOKEN secret; it checks for duplicates itself). Also use it directly instead of Zapier once
+     `state/usage.json` shows 95+ Zapier calls this month. Read its RESULT line: if ok, run
+     `publish_state.py record <id> <platform> <post_id> <url>` with those values (idempotent) and continue as a success,
+     noting "via Meta Graph API" in the report. If it is not ok, record the Zapier and Meta errors with `fail`.
+     For an unclear Zapier result (timeout), check the platform first; never fall back on top of a post that may be live.
+     YouTube has no fallback: on a YouTube failure use `fail` and let the next run retry.
    - After EACH success, immediately run `python pipeline/publish_state.py record <id> <platform> <post_id> <url>`,
      then `git add state && git commit -qm "published <id> <platform>" && git push -q`. This is what prevents duplicates.
    - On failure: `python pipeline/publish_state.py fail <id> <platform> "<short reason>"`, commit + push, continue.
