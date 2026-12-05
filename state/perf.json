@@ -1,0 +1,117 @@
+{
+ "videos": {
+  "qw0KpHuzWnE": {
+   "snaps": [
+    [
+     "2026-12-05T23:23:46Z",
+     1486,
+     15,
+     1
+    ]
+   ],
+   "checkpoints": {
+    "24h": {
+     "views": 1486,
+     "likes": 15,
+     "comments": 1,
+     "age_h": 28.7
+    }
+   },
+   "features": {
+    "topic": "Cracking knuckles",
+    "category": "body-myth",
+    "hook_style": "question",
+    "structure": "hook-facts-question",
+    "note": "made before the pipeline",
+    "duration_s": 21,
+    "publish_hour_ist": 0
+   },
+   "title": "What Happens When You Crack Your Knuckles?",
+   "published_at": "2026-12-04T18:43:59Z"
+  },
+  "cxN9AaORFUQ": {
+   "snaps": [
+    [
+     "2026-12-05T23:23:46Z",
+     1257,
+     14,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "features": {
+    "topic": "Holding in a sneeze",
+    "category": "body-habit",
+    "hook_style": "question",
+    "structure": "hook-facts-question",
+    "note": "made before the pipeline",
+    "duration_s": 24,
+    "publish_hour_ist": 22
+   },
+   "title": "What Happens When You Hold In A Sneeze?",
+   "published_at": "2026-12-05T17:09:40Z"
+  },
+  "8_PhSlbJiiY": {
+   "snaps": [
+    [
+     "2026-12-05T23:23:46Z",
+     241,
+     4,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-06-stay-awake",
+   "published_at": "2026-12-05T22:27:33Z",
+   "features": {
+    "topic": "Staying awake 24 hours",
+    "category": "brain-mind",
+    "hook_style": "question",
+    "hook": "What if you stay awake for twenty-four hours?",
+    "structure": "hook-facts-loop",
+    "words": 44,
+    "lines": 5,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 4,
+    "experiment": null,
+    "duration_s": 15,
+    "publish_hour_ist": 3
+   },
+   "title": "What Happens If You Stay Awake for 24 Hours?"
+  },
+  "ryGZ93pUuJ8": {
+   "snaps": [
+    [
+     "2026-12-05T23:23:46Z",
+     218,
+     1,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-07-delhi-smog",
+   "published_at": "2026-12-05T22:42:59Z",
+   "features": {
+    "topic": "Delhi smog = cigarettes a day (PM2.5, lungs)",
+    "category": "health-environment",
+    "hook_style": "question",
+    "hook": "What happens when you breathe Delhi's smog all day?",
+    "structure": "hook-facts-loop",
+    "words": 52,
+    "lines": 5,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 3,
+    "experiment": null,
+    "duration_s": 18,
+    "publish_hour_ist": 4
+   },
+   "title": "What Happens When You Breathe Delhi's Smog?"
+  }
+ },
+ "audience": {},
+ "reports": {
+  "weekly": "2026-12-06"
+ }
+}

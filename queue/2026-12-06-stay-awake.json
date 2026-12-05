@@ -3,14 +3,73 @@
   "topic": "Staying awake 24 hours",
   "title": "What Happens If You Stay Awake for 24 Hours?",
   "lines": [
-    {"text": "What if you stay awake for twenty-four hours?", "mood": "shock", "prop": "⏰", "pill": "24 HRS", "pill_color": "red", "highlight": ["AWAKE", "HOURS?"]},
-    {"text": "After seventeen hours, your brain acts like it had a couple of drinks.", "mood": "worried", "prop": "🍺", "pill": "17 HOURS", "highlight": ["SEVENTEEN", "DRINKS."]},
-    {"text": "By twenty-four, it's like being legally drunk.", "mood": "sleepy", "prop": "⚠️", "pill": "0.10%", "pill_color": "red", "highlight": ["LEGALLY", "DRUNK."]},
-    {"text": "Then your brain sneaks in tiny naps without asking.", "scene": "dark", "mood": "shock", "prop": "😴", "pill": "MICROSLEEP", "highlight": ["NAPS"]},
-    {"text": "So skip the all-nighter. Go to bed.", "mood": "happy", "prop": "🛏️", "highlight": ["BED."]}
+    {
+      "text": "What if you stay awake for twenty-four hours?",
+      "mood": "shock",
+      "prop": "⏰",
+      "pill": "24 HRS",
+      "pill_color": "red",
+      "highlight": [
+        "AWAKE",
+        "HOURS?"
+      ]
+    },
+    {
+      "text": "After seventeen hours, your brain acts like it had a couple of drinks.",
+      "mood": "worried",
+      "prop": "🍺",
+      "pill": "17 HOURS",
+      "highlight": [
+        "SEVENTEEN",
+        "DRINKS."
+      ]
+    },
+    {
+      "text": "By twenty-four, it's like being legally drunk.",
+      "mood": "sleepy",
+      "prop": "⚠️",
+      "pill": "0.10%",
+      "pill_color": "red",
+      "highlight": [
+        "LEGALLY",
+        "DRUNK."
+      ]
+    },
+    {
+      "text": "Then your brain sneaks in tiny naps without asking.",
+      "scene": "dark",
+      "mood": "shock",
+      "prop": "😴",
+      "pill": "MICROSLEEP",
+      "highlight": [
+        "NAPS"
+      ]
+    },
+    {
+      "text": "So skip the all-nighter. Go to bed.",
+      "mood": "happy",
+      "prop": "🛏️",
+      "highlight": [
+        "BED."
+      ]
+    }
   ],
   "caption": "17 hours awake hits your brain like a couple of drinks. 24 hours? Legally drunk. 😳\nHave you ever pulled an all-nighter? How did it go? 👇",
   "youtube_description": "Staying awake for 17 hours impairs you about as much as a blood alcohol level of 0.05%. At 24 hours it's like 0.10%, over the legal limit. Then microsleeps start.\nSource: Dawson & Reid, Nature 1997.",
-  "hashtags": ["#shorts", "#sleep", "#allnighter", "#brain", "#science", "#humanbody", "#didyouknow", "#facts"],
-  "sources": ["https://www.nature.com/articles/40775"]
+  "hashtags": [
+    "#shorts",
+    "#sleep",
+    "#allnighter",
+    "#brain",
+    "#science",
+    "#humanbody",
+    "#didyouknow",
+    "#facts"
+  ],
+  "sources": [
+    "https://www.nature.com/articles/40775"
+  ],
+  "category": "brain-mind",
+  "hook_style": "question",
+  "structure": "hook-facts-loop"
 }

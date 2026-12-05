@@ -3,14 +3,73 @@
   "topic": "Delhi smog = cigarettes a day (PM2.5, lungs)",
   "title": "What Happens When You Breathe Delhi's Smog?",
   "lines": [
-    {"text": "What happens when you breathe Delhi's smog all day?", "mood": "shock", "prop": "🌫️", "pill": "AQI 450+", "pill_color": "red", "highlight": ["DELHI'S", "SMOG"]},
-    {"text": "Tiny PM2.5 specks, thirty times thinner than a hair, slip deep into your lungs.", "mood": "worried", "prop": "🫁", "pill": "PM2.5", "highlight": ["THINNER", "LUNGS."]},
-    {"text": "The smallest ones even sneak into your blood.", "scene": "dark", "mood": "shock", "prop": "🩸", "highlight": ["BLOOD."]},
-    {"text": "On the worst days, that's like smoking over ten cigarettes.", "mood": "worried", "prop": "🚬", "pill": "10+ A DAY", "pill_color": "red", "highlight": ["CIGARETTES."]},
-    {"text": "So mask up and stay in before you breathe Delhi's smog.", "mood": "happy", "prop": "😷", "highlight": ["MASK", "SMOG."]}
+    {
+      "text": "What happens when you breathe Delhi's smog all day?",
+      "mood": "shock",
+      "prop": "🌫️",
+      "pill": "AQI 450+",
+      "pill_color": "red",
+      "highlight": [
+        "DELHI'S",
+        "SMOG"
+      ]
+    },
+    {
+      "text": "Tiny PM2.5 specks, thirty times thinner than a hair, slip deep into your lungs.",
+      "mood": "worried",
+      "prop": "🫁",
+      "pill": "PM2.5",
+      "highlight": [
+        "THINNER",
+        "LUNGS."
+      ]
+    },
+    {
+      "text": "The smallest ones even sneak into your blood.",
+      "scene": "dark",
+      "mood": "shock",
+      "prop": "🩸",
+      "highlight": [
+        "BLOOD."
+      ]
+    },
+    {
+      "text": "On the worst days, that's like smoking over ten cigarettes.",
+      "mood": "worried",
+      "prop": "🚬",
+      "pill": "10+ A DAY",
+      "pill_color": "red",
+      "highlight": [
+        "CIGARETTES."
+      ]
+    },
+    {
+      "text": "So mask up and stay in before you breathe Delhi's smog.",
+      "mood": "happy",
+      "prop": "😷",
+      "highlight": [
+        "MASK",
+        "SMOG."
+      ]
+    }
   ],
   "caption": "On Delhi's worst smog days, one day of breathing is like smoking 10+ cigarettes. 😳\nWhat's the air like where you live today? 👇",
   "youtube_description": "PM2.5 particles are about 30x thinner than a human hair, reach deep into the lungs and the smallest enter the bloodstream. Berkeley Earth estimates every 22 µg/m³ of PM2.5 breathed for a day is like smoking one cigarette, so Delhi's 'severe' days (PM2.5 above 250) equal 10+ cigarettes.\nSources: Berkeley Earth (Muller & Muller 2015); US EPA particulate matter basics.",
-  "hashtags": ["#shorts", "#delhi", "#airpollution", "#smog", "#lungs", "#humanbody", "#science", "#didyouknow"],
-  "sources": ["https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/", "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"]
+  "hashtags": [
+    "#shorts",
+    "#delhi",
+    "#airpollution",
+    "#smog",
+    "#lungs",
+    "#humanbody",
+    "#science",
+    "#didyouknow"
+  ],
+  "sources": [
+    "https://berkeleyearth.org/air-pollution-and-cigarette-equivalence/",
+    "https://www.epa.gov/pm-pollution/particulate-matter-pm-basics"
+  ],
+  "category": "health-environment",
+  "hook_style": "question",
+  "structure": "hook-facts-loop"
 }

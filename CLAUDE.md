@@ -9,6 +9,7 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
 - Zapier Free = 100 tasks/month; from 2027-01-05 every successful Zapier app call = 1 task.
   Per run use at most: 3 publish calls (YouTube, Instagram, Facebook while `facebook_until` allows) + 2 stats calls.
   Stats calls only on odd days of the month after 2027-01-05. Never retry a failed call more than once in a run.
+  Growth Analytics calls: only when `growth.py plan` asks (weekly + monthly, about 5 a month). Gmail costs no Zapier task.
 - Save tokens: run the scripts below and read their short output; do not open big files, logs or raw JSON you don't need.
   Use the compact Zapier calls exactly as written (they use `fields=` so responses stay tiny).
 
@@ -45,10 +46,23 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
      fields=items(id,snippet(title,publishedAt),statistics(viewCount,likeCount,commentCount)) ; fail_on_errors=true
    - Instagram: `instagram_for_business_make_api_get_request` GET https://graph.facebook.com/v21.0/17841454368213049/media
      querystring fields=id,like_count,comments_count,timestamp,permalink ; limit=10 ; fail_on_errors=true
+   - **Growth Intelligence Agent, learn**: write the YouTube response body to `/tmp/yt.json` and run
+     `python pipeline/growth.py ingest-stats /tmp/yt.json` (snapshots + 24h/72h/7d/30d checkpoints in `state/perf.json`).
+     Then `python pipeline/growth.py plan`. If `analytics_call` is not null: one `youtube_make_api_get_request` GET
+     https://youtubeanalytics.googleapis.com/v2/reports with querystring = that object, fail_on_errors=true; save the body to
+     `/tmp/ya.json`, run `python pipeline/growth.py ingest-analytics /tmp/ya.json`. Same for `countries_call`
+     (`... ingest-analytics /tmp/yc.json countries`). Then `python pipeline/growth.py insights` (prints the patterns).
    - Only if a commentCount rose vs the last report: one more YouTube call to commentThreads
      (allThreadsRelatedToChannelId=UCcalQfueS_fEg7jTnK4-F_g, maxResults=10,
      fields=items(snippet(topLevelComment(snippet(textOriginal,authorDisplayName,videoId))))) and draft replies (never post them).
-4. **Research + next video**: web-search what is trending in the last 3 days in the US and India that fits the brand.
+4. **Research + next video**: first run `python pipeline/growth.py brief`: the Growth agent's instructions to research,
+   script and production. Follow it: prefer its categories, never use an `avoid_topics` topic, apply every `must_apply` field.
+   On Sundays also do one web search of successful science/body Shorts channels for topic gaps (learn angles, never copy).
+   Write 3+ hook candidates (2+ styles from `hook_styles_allowed`, each <=10 words, landing in the first 2 s, no intro);
+   pick the one matching `must_apply.hook_style` if set, else the best-ranked style; make it line 1.
+   Add to the spec: "hooks": [{text, style}], "hook_style", "category", "structure" (hook-facts-loop or hook-facts-question),
+   "experiment" and "length_scale" when `must_apply` says so. Every line must add a new fact or twist; no filler; no claim
+   without a credible source. Then web-search what is trending in the last 3 days in the US and India that fits the brand.
    Pick ONE topic with a surprising fact from a credible source. Write `queue/<YYYY-MM-DD>-<slug>.json` for tomorrow,
    copying the format of `queue/2026-12-06-stay-awake.json` (4-6 lines, 45-65 words total, hook in line 1, loop-back ending;
    per line: text, mood shock|worried|sleepy|happy|neutral, one emoji prop, optional short pill, optional scene dark, highlight words).
@@ -58,9 +72,13 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
 5. **Render health**: `gh api repos/arif8972/faceless-shorts-autopilot/actions/runs?per_page=3 --jq '.workflow_runs[]|[.name,.conclusion,.created_at]|@tsv'`.
    If the last "Render Shorts" run failed, re-run failed jobs once:
    `gh api -X POST repos/arif8972/faceless-shorts-autopilot/actions/runs/<id>/rerun-failed-jobs`, and report it.
-6. **Report**: write `/mnt/project-files/social-automation/reports/<IST date>.md` with: Summary (3 lines), Published today
+6. **Growth reports** (Gmail, to the notification address in the run prompt): if `growth.py plan` showed
+   `weekly_report` true, run `python pipeline/growth.py report weekly`, send its subject/body, then
+   `python pipeline/growth.py sent weekly`. Same with `monthly` when `monthly_review` is true (1st of the month).
+   Commit + push `state/` after.
+7. **Report**: write `/mnt/project-files/social-automation/reports/<IST date>.md` with: Summary (3 lines), Published today
    (links), Analytics (table, change vs last report), Comments to answer (draft replies), Next video queued,
-   Problems (failed calls, QA failures, quotas, email notices not sent), Usage (Zapier calls this run, month-to-date estimate from
+   Problems (failed calls, QA failures, quotas, email notices not sent), Growth (the insights lines printed above, active experiment), Usage (Zapier calls this run, month-to-date estimate from
    `state/usage.json`, which you update: {"YYYY-MM": calls}). Also copy `state/topic-history.md` to
    `/mnt/project-files/social-automation/topic-history.md`. End with a 2-line summary.
 

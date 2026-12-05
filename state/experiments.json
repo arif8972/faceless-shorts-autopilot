@@ -1,0 +1,47 @@
+{
+ "active": {
+  "name": "hook-style-1",
+  "variable": "hook_style",
+  "arms": [
+   "question",
+   "shock-stat"
+  ],
+  "why": "all 4 videos so far open with a question; test a number-first hook",
+  "started": "2026-12-05T23:23:46Z",
+  "assigned": 0,
+  "stats": {
+   "question": {
+    "n": 0,
+    "views": null,
+    "ret": null
+   },
+   "shock-stat": {
+    "n": 0,
+    "views": null,
+    "ret": null
+   }
+  }
+ },
+ "queue": [
+  {
+   "name": "pace-1",
+   "variable": "length_scale",
+   "arms": [
+    "0.95",
+    "0.88"
+   ],
+   "why": "faster narration may lift % viewed and replays"
+  },
+  {
+   "name": "ending-1",
+   "variable": "structure",
+   "arms": [
+    "hook-facts-loop",
+    "hook-facts-question"
+   ],
+   "why": "loop-back ending vs ending on a question to the viewer"
+  }
+ ],
+ "done": [],
+ "defaults": {}
+}
