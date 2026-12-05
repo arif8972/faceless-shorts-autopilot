@@ -1,0 +1,32 @@
+name: Benchmark rtk (manual)
+# Measures how much rtk shrinks the shell output our scheduled Claude sessions actually produce.
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  bench:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 30 }
+      - name: Install rtk (official install script)
+        run: |
+          curl -fsSL https://raw.githubusercontent.com/rtk-ai/rtk/refs/heads/master/install.sh | sh
+          echo "$HOME/.local/bin" >> "$GITHUB_PATH"
+      - name: Measure
+        run: |
+          rtk --version || true
+          python3 - <<'PY'
+          import subprocess, json
+          cmds = [["git","log","-n","20"],["git","status"],["git","show","--stat","HEAD"],["ls","-la","pipeline","queue","state"],
+                  ["grep","-rn","def ","pipeline"],["cat","state/topic-history.md"]]
+          rows=[]; tr=tt=0
+          for c in cmds:
+              raw = subprocess.run(c, capture_output=True, text=True).stdout
+              r = subprocess.run(["rtk"]+c, capture_output=True, text=True)
+              out = r.stdout if r.returncode == 0 else raw
+              rows.append((" ".join(c), len(raw), len(out))); tr+=len(raw); tt+=len(out)
+          for n,a,b in rows: print(f"{n:40s} raw {a:6d} B  rtk {b:6d} B  saved {100*(a-b)/max(a,1):5.1f}%")
+          print(f"TOTAL raw {tr} B (~{tr//4} tokens)  rtk {tt} B (~{tt//4} tokens)  saved {100*(tr-tt)/max(tr,1):.1f}%")
+          PY
