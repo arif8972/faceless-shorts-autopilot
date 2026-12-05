@@ -14,7 +14,9 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
 
 ## Order of work (each step is safe to re-run; resume where state says)
 1. `git pull -q`. Run `python pipeline/publish_state.py next`.
-2. **Publish** (only if `id` is not null), one platform at a time, in the order of `todo`:
+2. **Publish** (only if `id` is not null), one platform at a time, in the order of `todo`.
+   First check `gh api repos/arif8972/faceless-shorts-autopilot --jq .private`: if `true`, the video links are not public,
+   so skip publishing (don't count it as a failure) and say in the report that the repo must be made public.
    - youtube: Zapier `youtube_upload_video` (selected_api YouTubeV4CLIAPI, action upload_video) with
      video=video_url, title, description=youtube_description, tags=youtube_tags, privacy_status=public,
      made_for_kids=false, category_id 27 (Education), notify_subscribers=true. Post id = returned video id.
