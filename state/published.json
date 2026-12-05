@@ -1,6 +1,16 @@
 {
   "_doc": "One entry per video id. A platform key is written only after that platform confirms the upload, so a resumed run never re-posts. Never delete entries.",
-  "videos": {},
+  "videos": {
+    "2026-12-06-stay-awake": {
+      "done": {
+        "youtube": {
+          "post_id": "8_PhSlbJiiY",
+          "url": "https://youtube.com/shorts/8_PhSlbJiiY",
+          "at": "2026-12-05T22:27:24Z"
+        }
+      }
+    }
+  },
   "platforms": [
     "youtube",
     "instagram",
