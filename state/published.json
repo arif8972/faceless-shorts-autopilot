@@ -10,7 +10,7 @@
         },
         "instagram": {
           "post_id": "17930765085440313",
-          "url": "",
+          "url": "https://www.instagram.com/reel/DglWeIEIUbm/",
           "at": "2026-12-05T22:30:32Z"
         },
         "facebook": {
@@ -37,5 +37,6 @@
     "facebook"
   ],
   "facebook_until": "2027-01-05",
-  "notify_since": "2026-12-05T23:30:00Z"
+  "notify_since": "2026-12-05T23:30:00Z",
+  "instagram_daily_cap_from": "2027-01-05"
 }

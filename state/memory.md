@@ -1,0 +1,50 @@
+# Project memory (read at the start of every session; keep it current)
+
+Public repo: never put the owner's email address, phone number, tokens or secrets here.
+Times are IST (Asia/Kolkata).
+
+## Owner's standing instructions
+- Use only free tiers plus the owner's existing Claude Pro. Never buy, upgrade, enable billing or add paid APIs or credits without explicit approval. Pause safely when a free quota runs out. Stay inside Zapier Free (100 tasks a month; MCP calls count as tasks from 2027-01-05).
+- Everything must run in the cloud with the owner's PC off. No local dependency.
+- Never post the same video twice. Never report a failed upload as successful. Verify before claiming anything is done.
+- Never reply to, like, delete or edit posts or comments. Never change account or channel settings without the owner's approval.
+- Keep token use low: use deterministic scripts and compact API calls.
+- Report in IST. Email the owner after every publish or unrecoverable failure, send an end-of-day summary, and send weekly and monthly growth reports. The address is in the scheduled-task prompt, not here.
+- WhatsApp notifications are disabled (Meta rejected sends from the connected number; the owner switched to Gmail on 6 Dec 2026).
+- Two videos a day: owner request, 6 Dec 2026, 4:56 AM.
+
+## Channel and accounts
+- Brand "WonderToon AI": 15-25 s animated "What happens when / if..." body-science Shorts for US and India.
+- YouTube "Mind Shadows" (UCcalQfueS_fEg7jTnK4-F_g). Its description and keywords are still true-crime and horror, a mismatch; the owner was asked on 6 Dec whether to rebrand.
+- Instagram Business wondertoonai_world (17841454368213049). Facebook Page WonderToon AI (1355663054306856).
+- Connectors: Zapier MCP (YouTube, Instagram for Business, Facebook Pages), Gmail (Claude connector), GitHub.
+
+## System (what exists, so nothing is rebuilt)
+- Render: `.github/workflows/render.yml`. A push to queue/*.json triggers Piper TTS, a Pillow cartoon, FFmpeg, then 14 QA checks, then a GitHub Release (public video URL).
+- Publish: daily scheduled Claude runs follow CLAUDE.md. `pipeline/publish_state.py` is the duplicate guard (state/published.json).
+- Email: `publish_state.py notices` and `notified` handle per-platform emails; `pipeline/daily_summary.py` handles the end-of-day email.
+- Growth Intelligence Agent: `pipeline/growth.py`. Data in state/perf.json, state/experiments.json and state/growth-insights.md; enforced by check_spec.py.
+- Sync: `.github/workflows/sync-state.yml` copies queue/ and state/ from claude/* branches to main.
+- Schedule (IST): publish + research runs at 7:47 AM and 6:47 PM; daily summary at 11:41 PM.
+- Facebook is dropped on 2027-01-05. From then Instagram is capped at 1 post a day, the other daily video goes to YouTube only, and stats calls are reduced (Zapier budget).
+
+## Completed (verified)
+- 4 Dec, 12:13 AM (5 Dec IST): "Crack Your Knuckles" on YouTube (qw0KpHuzWnE) and Instagram. Made before the pipeline.
+- 5 Dec, 10:39 PM: "Hold In A Sneeze" on YouTube (cxN9AaORFUQ) and Instagram. Made before the pipeline.
+- 6 Dec, early: cloud render verified twice (stay-awake 14 s, delhi-smog 17.3 s, all QA passed). Repo made public by the owner.
+- 6 Dec, 3:57-4:00 AM: stay-awake published on YouTube 8_PhSlbJiiY, Instagram 17930765085440313 (reel DglWeIEIUbm) and Facebook 1177713871419778.
+- 6 Dec, 4:12 AM: delhi-smog published on YouTube ryGZ93pUuJ8.
+- 6 Dec, 4:47 AM: Gmail notification test email delivered (with attachment).
+- 6 Dec, 4:54 AM: Growth agent built and tested; test weekly report email delivered.
+
+## Errors and fixes (do not repeat)
+- Instagram "Video is still processing": wait 3 min, check the media list, retry once.
+- delhi-smog Instagram: the first attempt hit that error. At 4:58 AM on 6 Dec it was confirmed NOT live, so it is safe to publish. Facebook not attempted yet.
+- A YouTube "Deleted video" SpE2gkWFVoc appeared around 4:06 AM on 6 Dec. Unexplained; the owner was told.
+- WhatsApp Business send failed ("Object ... does not exist or missing permissions"); integration disabled.
+- Gmail attachments must be files under /home/claude (not /tmp); notices put them in .notify/.
+- `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
+
+## Pending
+- delhi-smog: Instagram and Facebook (next run).
+- Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.

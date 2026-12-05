@@ -39,7 +39,11 @@ jobs:
           # Merge rule: take the branch's queue files; for state, published.json is merged key by key so
           # no publish record is ever lost, and other state files take the newer branch copy.
           git show "FETCH_HEAD:state/published.json" > /tmp/branch_published.json
-          git checkout FETCH_HEAD -- queue state/topic-history.md state/usage.json 2>/dev/null || git checkout FETCH_HEAD -- queue state/topic-history.md
+          git checkout FETCH_HEAD -- queue
+          # every other state file (topic history, usage, perf DB, experiments, insights, memory, activity log, summary)
+          for f in $(git ls-tree --name-only FETCH_HEAD state/); do
+            [ "$f" = "state/published.json" ] || git checkout FETCH_HEAD -- "$f"
+          done
           python3 - <<'PY'
           import json
           main = json.load(open("state/published.json")); br = json.load(open("/tmp/branch_published.json"))
@@ -49,8 +53,13 @@ jobs:
                   m.setdefault(k, {}).update({p: r for p, r in v.get(k, {}).items() if p not in m.get(k, {})})
               for p, n in v.get("fails", {}).items():
                   m.setdefault("fails", {})[p] = max(n, m.get("fails", {}).get(p, 0))
+              m.setdefault("notified", {}).update({k: t for k, t in v.get("notified", {}).items() if k not in m["notified"]})
+              for p in v.get("skipped", []):
+                  if p not in m.setdefault("skipped", []): m["skipped"].append(p)
               errs = m.setdefault("errors", [])
               errs += [e for e in v.get("errors", []) if e not in errs]
+          for k, val in br.items():
+              if k != "videos": main.setdefault(k, val)
           json.dump(main, open("state/published.json", "w"), indent=2, ensure_ascii=False)
           PY
           git add queue state

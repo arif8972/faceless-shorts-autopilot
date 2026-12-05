@@ -43,14 +43,37 @@ def platforms_enabled(s):
     until = s.get("facebook_until")
     if until and datetime.date.today().isoformat() >= until and "facebook" in ps:
         ps.remove("facebook")
+    cap = s.get("instagram_daily_cap_from")
+    if cap and datetime.date.today().isoformat() >= cap and "instagram" in ps:
+        ist = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+        today = datetime.datetime.now(ist).date().isoformat()
+        posted_today = sum(1 for v in s.get("videos", {}).values() for p, d in v.get("done", {}).items()
+                           if p == "instagram" and _ist_date(d.get("at", "")) == today)
+        if posted_today >= 1:
+            ps.remove("instagram")
     return ps
+
+
+def _ist_date(ts):
+    try:
+        t = datetime.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+        return t.astimezone(datetime.timezone(datetime.timedelta(hours=5, minutes=30))).date().isoformat()
+    except ValueError:
+        return ""
 
 
 def cmd_next():
     s = load(); vids = s.setdefault("videos", {})
     for r in releases():
         vid = r["tag_name"]; v = vids.get(vid, {})
-        todo = [p for p in platforms_enabled(s) if p not in v.get("done", {}) and v.get("fails", {}).get(p, 0) < MAX_FAILS]
+        enabled = platforms_enabled(s)
+        if "instagram" in s.get("platforms", PLATFORMS) and "instagram" not in enabled \
+                and "instagram" not in v.get("done", {}) and s.get("instagram_daily_cap_from"):
+            # daily Instagram cap reached: this video stays YouTube(-only); never back-fill it later
+            vids.setdefault(vid, v).setdefault("skipped", []).append("instagram") if "instagram" not in v.get("skipped", []) else None
+            save(s)
+        todo = [p for p in enabled if p not in v.get("done", {}) and p not in v.get("skipped", [])
+                and v.get("fails", {}).get(p, 0) < MAX_FAILS]
         if not todo:
             continue
         assets = {a["name"]: a["browser_download_url"] for a in r["assets"]}

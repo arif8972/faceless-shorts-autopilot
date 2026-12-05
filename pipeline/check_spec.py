@@ -50,7 +50,7 @@ def main(p):
     if not (40 <= n <= 75): errs.append(f"script is {n} words, want 40-75")
     if not (4 <= len(lines) <= 7): errs.append(f"{len(lines)} lines, want 4-7")
     if "#shorts" not in [h.lower() for h in s.get("hashtags", [])]: errs.append("add #shorts")
-    if s.get("id", "") >= "2026-12-08":  # Growth agent rules for every new video
+    if s.get("id", "") >= "2026-12-07-a":  # Growth agent rules for every new video
         errs += growth_checks(s, lines)
     hist = open(os.path.join(os.path.dirname(__file__), "..", "state", "topic-history.md")).read().splitlines()
     mine = words(s.get("topic", "") + " " + s.get("title", ""))

@@ -4,11 +4,23 @@ Brand: "WonderToon AI", 15-25 s animated "What happens when / if..." body-and-sc
 Accounts: YouTube channel "Mind Shadows", Instagram Business `wondertoonai_world` (id 17841454368213049),
 Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30).
 
+## Memory (read first, every session)
+Read `state/memory.md` (owner's standing instructions, what exists, history, errors, pending) before doing anything,
+and don't rebuild what it lists. After each important action append one line to `state/activity-log.md`
+(`YYYY-MM-DD HH:MM IST | run | action | result`). At the end of the run update the "Pending" section of
+`state/memory.md` and copy it to `/mnt/project-files/social-automation/memory.md`. Commit + push with `state/`.
+
+## Schedule
+Two publish + research runs a day (7:47 AM and 6:47 PM IST). Each run publishes the next ready video and queues ONE new
+video, so two unique videos go out daily. An 11:41 PM IST summary run only sends the daily summary email (see the end of this file).
+
 ## Budget rules (hard)
 - Free tiers only. Never buy, upgrade, enable billing, or add paid APIs. If a quota is hit, stop that part, say so in the report.
 - Zapier Free = 100 tasks/month; from 2027-01-05 every successful Zapier app call = 1 task.
   Per run use at most: 3 publish calls (YouTube, Instagram, Facebook while `facebook_until` allows) + 2 stats calls.
-  Stats calls only on odd days of the month after 2027-01-05. Never retry a failed call more than once in a run.
+  From 2027-01-05: Instagram is limited to 1 post a day (publish_state enforces it, the other video is YouTube-only),
+  the YouTube stats call runs only every 3rd day, and the Instagram stats call only to verify an unclear publish.
+  Before 2027-01-05 stats calls run every run. Never retry a failed call more than once in a run.
   Growth Analytics calls: only when `growth.py plan` asks (weekly + monthly, about 5 a month). Gmail costs no Zapier task.
 - Save tokens: run the scripts below and read their short output; do not open big files, logs or raw JSON you don't need.
   Use the compact Zapier calls exactly as written (they use `fields=` so responses stay tiny).
@@ -63,7 +75,9 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
    Add to the spec: "hooks": [{text, style}], "hook_style", "category", "structure" (hook-facts-loop or hook-facts-question),
    "experiment" and "length_scale" when `must_apply` says so. Every line must add a new fact or twist; no filler; no claim
    without a credible source. Then web-search what is trending in the last 3 days in the US and India that fits the brand.
-   Pick ONE topic with a surprising fact from a credible source. Write `queue/<YYYY-MM-DD>-<slug>.json` for tomorrow,
+   Vary the story angle, hook style and visual mix (dark scenes, pills, props) from the last 3 videos.
+   Pick ONE topic with a surprising fact from a credible source. Write ONE new `queue/<YYYY-MM-DD>-<a|b>-<slug>.json` (date = the day it will publish; `a` for the morning slot,
+   `b` for the evening slot; take the next free slot after the newest file in queue/),
    copying the format of `queue/2026-12-06-stay-awake.json` (4-6 lines, 45-65 words total, hook in line 1, loop-back ending;
    per line: text, mood shock|worried|sleepy|happy|neutral, one emoji prop, optional short pill, optional scene dark, highlight words).
    Run `python pipeline/check_spec.py <file>`; if it fails, fix or pick another topic (max 3 tries).
@@ -91,3 +105,8 @@ If `git push` to your branch fails, retry once, then report it.
 - Never post the same id twice to a platform: `publish_state.py` is the source of truth; never edit `done` by hand.
 - Never reply, like, delete or edit posts or comments. Never change account settings.
 - Never put secrets or tokens in the repo.
+
+## Summary run (11:41 PM IST task)
+`git pull -q`; `python pipeline/daily_summary.py`. If `already_sent` is false, send subject/body with Gmail to the
+notification address in the run prompt, then `python pipeline/daily_summary.py sent`, append to the activity log, commit + push
+`state/`. Nothing else: no Zapier calls, no research.
