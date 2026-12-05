@@ -1,0 +1,59 @@
+name: Sync state to main
+
+# Scheduled Claude sessions push to their own claude/* branch. This copies only queue/ and state/
+# from that branch onto main, so the next day's run (which starts from main) sees the topic history
+# and publishing records. Code changes on those branches are never merged automatically.
+on:
+  push:
+    branches: ["claude/**"]
+    paths: ["queue/**", "state/**"]
+  workflow_dispatch:
+    inputs:
+      branch:
+        description: "Branch to copy queue/ and state/ from"
+        required: true
+
+concurrency:
+  group: sync-state
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - name: Copy queue/ and state/ onto main
+        env:
+          SRC: ${{ github.event.inputs.branch || github.ref_name }}
+        run: |
+          git config user.name "autopilot-sync"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git fetch -q origin "$SRC"
+          # Merge rule: take the branch's queue files; for state, published.json is merged key by key so
+          # no publish record is ever lost, and other state files take the newer branch copy.
+          git show "FETCH_HEAD:state/published.json" > /tmp/branch_published.json
+          git checkout FETCH_HEAD -- queue state/topic-history.md state/usage.json 2>/dev/null || git checkout FETCH_HEAD -- queue state/topic-history.md
+          python3 - <<'PY'
+          import json
+          main = json.load(open("state/published.json")); br = json.load(open("/tmp/branch_published.json"))
+          for vid, v in br.get("videos", {}).items():
+              m = main.setdefault("videos", {}).setdefault(vid, {})
+              for k in ("done",):
+                  m.setdefault(k, {}).update({p: r for p, r in v.get(k, {}).items() if p not in m.get(k, {})})
+              for p, n in v.get("fails", {}).items():
+                  m.setdefault("fails", {})[p] = max(n, m.get("fails", {}).get(p, 0))
+              errs = m.setdefault("errors", [])
+              errs += [e for e in v.get("errors", []) if e not in errs]
+          json.dump(main, open("state/published.json", "w"), indent=2, ensure_ascii=False)
+          PY
+          git add queue state
+          if git diff --cached --quiet; then echo "nothing to sync"; exit 0; fi
+          git commit -qm "sync state from $SRC"
+          for i in 1 2 3; do git push -q origin HEAD:main && break; git pull -q --rebase origin main; done

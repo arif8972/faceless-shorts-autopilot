@@ -56,6 +56,11 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
    `state/usage.json`, which you update: {"YYYY-MM": calls}). Also copy `state/topic-history.md` to
    `/mnt/project-files/social-automation/topic-history.md`. End with a 2-line summary.
 
+## Branches
+This session may push to its own `claude/...` branch instead of main. That's fine: the "Sync state to main"
+workflow copies `queue/` and `state/` onto main after each push. Never push code changes; only `queue/` and `state/`.
+If `git push` to your branch fails, retry once, then report it.
+
 ## Never
 - Never post the same id twice to a platform: `publish_state.py` is the source of truth; never edit `done` by hand.
 - Never reply, like, delete or edit posts or comments. Never change account settings.
