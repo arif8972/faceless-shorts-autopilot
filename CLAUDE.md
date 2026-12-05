@@ -22,6 +22,8 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
      made_for_kids=false, category_id 27 (Education), notify_subscribers=true. Post id = returned video id.
    - instagram: Zapier `instagram_for_business_publish_video` (InstagramBusinessCLIAPI, publish_video) with
      video=video_url, caption=caption, instagramPageId=17841454368213049. Post id = returned media id.
+     If it errors with "Video is still processing", wait 3 minutes, run the Instagram stats call (step 3) to confirm
+     the Reel is NOT live, then retry once (this happened on the first test and the retry succeeded).
    - facebook: Zapier `facebook_pages_create_page_video` (FacebookV2CLIAPI, page_video) with
      page=1355663054306856, source=video_url, title, description=caption.
    - After EACH success, immediately run `python pipeline/publish_state.py record <id> <platform> <post_id> <url>`,

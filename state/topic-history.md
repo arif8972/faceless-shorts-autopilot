@@ -5,7 +5,7 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 
 2026-12-04 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Knuckle cracking is gas, not bones | What Happens When You Crack Your Knuckles?
 2026-12-05 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Holding in a sneeze | What Happens When You Hold In A Sneeze?
-2026-12-05 | MADE, NOT POSTED | — | Staying awake 24 hours (17h awake = 2 drinks) | What happens if you stay awake for 24 hours?
+2026-12-06 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Staying awake 24 hours (17h awake = 2 drinks) | What happens if you stay awake for 24 hours?
 2026-12-06 | SUGGESTED | WonderToon AI (YT Mind Shadows, IG, FB) | Delhi smog = cigarettes a day (PM2.5, lungs) | What Happens When You Breathe Delhi's Air?
 2026-12-06 | SUGGESTED | WonderToon AI (YT Mind Shadows, IG, FB) | Pruney fingers are nerves, same pattern every time | Why Your Fingers Wrinkle the Same Way Every Time
 2026-12-06 | SUGGESTED | WonderToon AI (YT Mind Shadows, IG, FB) | Cold makes you pee more (cold diuresis, kidneys) | Why Does Cold Weather Make You Pee More?

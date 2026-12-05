@@ -75,7 +75,7 @@ def cmd_record(vid, platform, post_id, url=""):
     done = v.setdefault("done", {})
     if platform in done:
         print(f"already recorded {vid} {platform}"); return
-    done[platform] = {"post_id": post_id, "url": url, "at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"}
+    done[platform] = {"post_id": post_id, "url": url, "at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
     save(s); print(f"recorded {vid} {platform} {post_id}")
 
 
@@ -83,7 +83,7 @@ def cmd_fail(vid, platform, reason):
     s = load(); v = s.setdefault("videos", {}).setdefault(vid, {})
     f = v.setdefault("fails", {}); f[platform] = f.get(platform, 0) + 1
     v.setdefault("errors", []).append({"platform": platform, "reason": reason[:300],
-                                       "at": datetime.datetime.utcnow().isoformat(timespec="seconds") + "Z"})
+                                       "at": datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")})
     save(s); print(f"{vid} {platform} fail #{f[platform]}" + (" -> giving up on this platform" if f[platform] >= MAX_FAILS else ""))
 
 
