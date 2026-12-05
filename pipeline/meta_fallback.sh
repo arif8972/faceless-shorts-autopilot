@@ -23,4 +23,4 @@ done
 tmp=$(mktemp -d)
 gh api repos/$R/actions/runs/$run/logs > "$tmp/l.zip" 2>/dev/null || true
 line=$(unzip -p "$tmp/l.zip" 2>/dev/null | grep -o 'RESULT {.*' | tail -1 || true)
-echo "${line:-RESULT {\"ok\": false, \"error\": \"no result in logs\", \"run\": $run, \"status\": \"$st\"}}"
+if [ -n "$line" ]; then echo "$line"; else echo "RESULT {\"ok\": false, \"error\": \"no result in logs\", \"run\": $run, \"status\": \"$st\"}"; fi
