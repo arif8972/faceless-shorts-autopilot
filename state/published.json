@@ -1,0 +1,4 @@
+{
+  "_doc": "One entry per video id. A platform key is written only after that platform confirms the upload, so a resumed run never re-posts. Never delete entries.",
+  "videos": {}
+}

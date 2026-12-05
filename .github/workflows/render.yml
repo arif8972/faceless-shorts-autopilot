@@ -1,0 +1,112 @@
+name: Render Shorts
+
+# Runs on GitHub's free cloud runners. Renders every spec in queue/ that has no release yet,
+# runs QA, and publishes passing videos as a GitHub Release (one release per video id).
+on:
+  push:
+    paths: ["queue/**.json"]
+  workflow_dispatch:
+    inputs:
+      spec:
+        description: "Optional: one spec path to (re)render, e.g. queue/2026-12-06-stay-awake.json"
+        required: false
+
+concurrency:
+  group: render
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      VOICE: en_US-ryan-high
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: System packages (FFmpeg, emoji font)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-noto-color-emoji fonts-dejavu-core > /dev/null
+          ffmpeg -version | head -1
+
+      - name: Python packages
+        run: pip install -q -r requirements.txt
+
+      - name: Cache voice model
+        id: voicecache
+        uses: actions/cache@v4
+        with:
+          path: models
+          key: piper-${{ env.VOICE }}-v1
+
+      - name: Download voice model (free, Hugging Face)
+        if: steps.voicecache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models
+          base="https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/high"
+          for i in 1 2 3; do
+            curl -fsSL -o models/voice.onnx "$base/$VOICE.onnx" && curl -fsSL -o models/voice.onnx.json "$base/$VOICE.onnx.json" && break
+            echo "retry $i"; sleep 10
+          done
+          ls -la models
+
+      - name: Find specs to render
+        id: find
+        run: |
+          python3 - <<'PY' > todo.txt
+          import glob, json, os, subprocess
+          one = "${{ github.event.inputs.spec }}".strip()
+          specs = [one] if one else sorted(glob.glob("queue/*.json"))
+          for s in specs:
+              sid = json.load(open(s))["id"]
+              exists = subprocess.run(["gh", "release", "view", sid], capture_output=True).returncode == 0
+              if one or not exists:
+                  print(s)
+          PY
+          cat todo.txt
+          echo "count=$(grep -c . todo.txt || true)" >> "$GITHUB_OUTPUT"
+
+      - name: Render, QA and release
+        if: steps.find.outputs.count != '0'
+        run: |
+          fail=0
+          while read -r spec; do
+            [ -z "$spec" ] && continue
+            id=$(python3 -c "import json,sys;print(json.load(open(sys.argv[1]))['id'])" "$spec")
+            out="out/$id"
+            ok=0
+            for attempt in 1 2; do
+              echo "::group::render $id (attempt $attempt)"
+              if python3 pipeline/render.py "$spec" --out "$out" --voice models/voice.onnx && python3 pipeline/qa.py "$out"; then ok=1; echo "::endgroup::"; break; fi
+              echo "::endgroup::"; sleep 5
+            done
+            if [ "$ok" = 1 ]; then
+              title=$(python3 -c "import json;print(json.load(open('$out/meta.json'))['title'])")
+              gh release delete "$id" --yes --cleanup-tag 2>/dev/null || true
+              gh release create "$id" "$out/video.mp4" "$out/cover.jpg" "$out/video.srt" "$out/meta.json" "$out/qa.json" "$out/contact.jpg" \
+                --title "$title" --notes "QA passed. Rendered by GitHub Actions run ${{ github.run_id }}."
+              echo "RELEASED $id"
+            else
+              echo "::error::QA or render failed for $id"
+              fail=1
+            fi
+          done < todo.txt
+          exit $fail
+
+      - name: Keep QA output for failed runs
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: failed-render
+          path: out/**/
+          retention-days: 7
