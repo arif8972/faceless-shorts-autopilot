@@ -31,6 +31,14 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
    - On failure: `python pipeline/publish_state.py fail <id> <platform> "<short reason>"`, commit + push, continue.
      If an upload's result is unclear (timeout), check the platform first (step 3 stats call shows new posts)
      before ever re-uploading.
+   - **Email notice right after each record/fail** (Gmail connector `send_message`, costs no Zapier task):
+     run `python pipeline/publish_state.py notices`. For each item send one email to the notification address given
+     in the run prompt (never write that address into the repo): to=[address], subject, body (plain text, as printed),
+     attachments=[attachment] if attachment is not null (it is already a file reference; pass it unchanged).
+     After each send succeeds: `python pipeline/publish_state.py notified <id> <platform> <kind> "<key>"`, then
+     `git add state && git commit -qm "notified <id> <platform>" && git push -q`. `notices` only lists unsent ones,
+     so re-runs never send twice. If Gmail fails, retry once without the attachment, else note it under Problems.
+     Never send WhatsApp messages (that integration is disabled).
 3. **Stats** (compact, 1 call each, see budget):
    - YouTube: `youtube_make_api_get_request` GET https://www.googleapis.com/youtube/v3/videos
      querystring part=statistics,snippet ; id=`python pipeline/publish_state.py ids` plus cxN9AaORFUQ,qw0KpHuzWnE ;
@@ -52,7 +60,7 @@ Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30)
    `gh api -X POST repos/arif8972/faceless-shorts-autopilot/actions/runs/<id>/rerun-failed-jobs`, and report it.
 6. **Report**: write `/mnt/project-files/social-automation/reports/<IST date>.md` with: Summary (3 lines), Published today
    (links), Analytics (table, change vs last report), Comments to answer (draft replies), Next video queued,
-   Problems (failed calls, QA failures, quotas), Usage (Zapier calls this run, month-to-date estimate from
+   Problems (failed calls, QA failures, quotas, email notices not sent), Usage (Zapier calls this run, month-to-date estimate from
    `state/usage.json`, which you update: {"YYYY-MM": calls}). Also copy `state/topic-history.md` to
    `/mnt/project-files/social-automation/topic-history.md`. End with a 2-line summary.
 

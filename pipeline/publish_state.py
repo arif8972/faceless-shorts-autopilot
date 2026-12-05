@@ -4,6 +4,8 @@
   python pipeline/publish_state.py record ID PLATFORM POST_ID [URL]  -> marks one platform done (idempotent)
   python pipeline/publish_state.py fail ID PLATFORM "reason"        -> logs a failed attempt (3 strikes = skip platform)
   python pipeline/publish_state.py ids             -> YouTube video ids we published (for the stats call)
+  python pipeline/publish_state.py notices         -> JSON list of emails still to send (success + failure), ready to pass to Gmail
+  python pipeline/publish_state.py notified ID PLATFORM KIND        -> marks that email sent (KIND = ok|fail); never sent twice
 
 Source of truth: GitHub Releases (rendered + QA passed) and state/published.json (what went out).
 """
@@ -87,6 +89,110 @@ def cmd_fail(vid, platform, reason):
     save(s); print(f"{vid} {platform} fail #{f[platform]}" + (" -> giving up on this platform" if f[platform] >= MAX_FAILS else ""))
 
 
+IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
+ATTACH_MAX = 20 * 1024 * 1024  # Gmail limit is 25 MB including encoding overhead
+
+
+def _ist(ts):
+    t = datetime.datetime.strptime(ts, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=datetime.timezone.utc)
+    return t.astimezone(IST).strftime("%d %b %Y, %I:%M %p IST")
+
+
+def _release(vid):
+    try:
+        return gh(f"repos/{REPO}/releases/tags/{vid}")
+    except subprocess.CalledProcessError:
+        return None
+
+
+def _asset(rel, name, dest=None):
+    a = next((a for a in rel["assets"] if a["name"] == name), None)
+    if not a:
+        return None
+    r = subprocess.run(["gh", "api", "-H", "Accept: application/octet-stream", f"repos/{REPO}/releases/assets/{a['id']}"],
+                       capture_output=True, check=True)
+    if dest:
+        open(dest, "wb").write(r.stdout); return dest
+    return r.stdout
+
+
+def cmd_notices():
+    """Emails owed: one per platform success or final failure, recorded in state so a re-run never re-sends."""
+    import hashlib
+    s = load(); out = []
+    for vid, v in sorted(s.get("videos", {}).items()):
+        sent = v.get("notified", {})
+        events = [(p, "ok", d) for p, d in v.get("done", {}).items()]
+        last_err = {}
+        for e in v.get("errors", []):
+            last_err[e["platform"]] = e
+        events += [(p, "fail", e) for p, e in last_err.items() if p not in v.get("done", {})]
+        for p, kind, d in events:
+            key = f"{p}:{kind}" if kind == "ok" else f"{p}:fail:{d['at']}"
+            if key in sent or (kind == "ok" and d.get("at", "") < s.get("notify_since", "")) \
+               or (kind == "fail" and d.get("at", "") < s.get("notify_since", "")):
+                continue
+            out.append((vid, p, kind, d, key))
+    res = []
+    for vid, p, kind, d, key in out:
+        rel = _release(vid); meta = {}
+        if rel:
+            try:
+                meta = json.loads(_asset(rel, "meta.json") or b"{}")
+            except Exception:
+                meta = {}
+        title = (meta.get("title") or vid)[:100]
+        tags = " ".join(meta.get("hashtags") or [])
+        video_url = next((a["browser_download_url"] for a in (rel or {}).get("assets", []) if a["name"] == "video.mp4"), "")
+        url = d.get("url") or ""
+        if kind == "ok" and not url and p == "instagram":
+            url = "https://www.instagram.com/wondertoonai_world/reels/ (media id " + d.get("post_id", "") + ")"
+        name = {"youtube": "YouTube", "instagram": "Instagram", "facebook": "Facebook"}.get(p, p)
+        attach = None
+        if kind == "ok" and rel:
+            path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".notify", f"{vid}.mp4")); os.makedirs(os.path.dirname(path), exist_ok=True)
+            if not os.path.exists(path):
+                _asset(rel, "video.mp4", path)
+            if os.path.getsize(path) <= ATTACH_MAX:
+                h = hashlib.sha256(open(path, "rb").read()).hexdigest()
+                attach = {"content": f"sha256:{h}:{path}", "filename": f"{vid}.mp4", "mimeType": "video/mp4"}
+        status = "Successfully Published" if kind == "ok" else "FAILED: " + d.get("reason", "")
+        subject = (f"Video Published Successfully | {name} | {title}" if kind == "ok"
+                   else f"Video Publishing FAILED | {name} | {title}")
+        body = "\n".join([
+            f"Upload status: {status}",
+            f"Platform: {name}",
+            f"Video title: {title}",
+            f"Published URL: {url}" if kind == "ok" else "Published URL: (not published)",
+            f"Date and time: {_ist(d['at'])}",
+            f"Video file: {video_url}" + (" (also attached)" if attach else ""),
+            "",
+            "Caption and hashtags:",
+            (meta.get("caption") or "") + ("\n\n" + tags if tags else ""),
+            "",
+            f"Video id: {vid}" + (f" | Post id: {d.get('post_id')}" if kind == "ok" else ""),
+            "Sent automatically by the WonderToon AI autopilot.",
+        ])
+        res.append({"id": vid, "platform": p, "kind": kind, "key": key, "subject": subject, "body": body,
+                    "attachment": attach})
+    print(json.dumps(res, ensure_ascii=False))
+
+
+def cmd_notified(vid, platform, kind, key=None):
+    s = load(); v = s.setdefault("videos", {}).setdefault(vid, {})
+    sent = v.setdefault("notified", {})
+    if key is None:
+        if kind == "ok":
+            key = f"{platform}:ok"
+        else:
+            last = [e for e in v.get("errors", []) if e["platform"] == platform]
+            key = f"{platform}:fail:{last[-1]['at']}" if last else f"{platform}:fail"
+    if key in sent:
+        print(f"already notified {key}"); return
+    sent[key] = datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+    save(s); print(f"notified {vid} {key}")
+
+
 def cmd_ids():
     s = load()
     print(",".join(v["done"]["youtube"]["post_id"] for v in s.get("videos", {}).values() if "youtube" in v.get("done", {})))
@@ -95,4 +201,4 @@ def cmd_ids():
 if __name__ == "__main__":
     a = sys.argv[1:]
     {"next": lambda: cmd_next(), "record": lambda: cmd_record(*a[1:5]), "fail": lambda: cmd_fail(*a[1:4]),
-     "ids": lambda: cmd_ids()}[a[0]]()
+     "ids": lambda: cmd_ids(), "notices": lambda: cmd_notices(), "notified": lambda: cmd_notified(*a[1:5])}[a[0]]()
