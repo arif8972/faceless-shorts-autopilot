@@ -1,0 +1,58 @@
+# WonderToon AI autopilot: runbook for the daily cloud session
+
+Brand: "WonderToon AI", 15-25 s animated "What happens when / if..." body-and-science Shorts for US + India.
+Accounts: YouTube channel "Mind Shadows", Instagram Business `wondertoonai_world` (id 17841454368213049),
+Facebook Page "WonderToon AI" (id 1355663054306856). Owner: Arif (IST, UTC+5:30).
+
+## Budget rules (hard)
+- Free tiers only. Never buy, upgrade, enable billing, or add paid APIs. If a quota is hit, stop that part, say so in the report.
+- Zapier Free = 100 tasks/month; from 2027-01-05 every successful Zapier app call = 1 task.
+  Per run use at most: 3 publish calls (YouTube, Instagram, Facebook while `facebook_until` allows) + 2 stats calls.
+  Stats calls only on odd days of the month after 2027-01-05. Never retry a failed call more than once in a run.
+- Save tokens: run the scripts below and read their short output; do not open big files, logs or raw JSON you don't need.
+  Use the compact Zapier calls exactly as written (they use `fields=` so responses stay tiny).
+
+## Order of work (each step is safe to re-run; resume where state says)
+1. `git pull -q`. Run `python pipeline/publish_state.py next`.
+2. **Publish** (only if `id` is not null), one platform at a time, in the order of `todo`:
+   - youtube: Zapier `youtube_upload_video` (selected_api YouTubeV4CLIAPI, action upload_video) with
+     video=video_url, title, description=youtube_description, tags=youtube_tags, privacy_status=public,
+     made_for_kids=false, category_id 27 (Education), notify_subscribers=true. Post id = returned video id.
+   - instagram: Zapier `instagram_for_business_publish_video` (InstagramBusinessCLIAPI, publish_video) with
+     video=video_url, caption=caption, instagramPageId=17841454368213049. Post id = returned media id.
+   - facebook: Zapier `facebook_pages_create_page_video` (FacebookV2CLIAPI, page_video) with
+     page=1355663054306856, source=video_url, title, description=caption.
+   - After EACH success, immediately run `python pipeline/publish_state.py record <id> <platform> <post_id> <url>`,
+     then `git add state && git commit -qm "published <id> <platform>" && git push -q`. This is what prevents duplicates.
+   - On failure: `python pipeline/publish_state.py fail <id> <platform> "<short reason>"`, commit + push, continue.
+     If an upload's result is unclear (timeout), check the platform first (step 3 stats call shows new posts)
+     before ever re-uploading.
+3. **Stats** (compact, 1 call each, see budget):
+   - YouTube: `youtube_make_api_get_request` GET https://www.googleapis.com/youtube/v3/videos
+     querystring part=statistics,snippet ; id=`python pipeline/publish_state.py ids` plus cxN9AaORFUQ,qw0KpHuzWnE ;
+     fields=items(id,snippet(title,publishedAt),statistics(viewCount,likeCount,commentCount)) ; fail_on_errors=true
+   - Instagram: `instagram_for_business_make_api_get_request` GET https://graph.facebook.com/v21.0/17841454368213049/media
+     querystring fields=id,like_count,comments_count,timestamp,permalink ; limit=10 ; fail_on_errors=true
+   - Only if a commentCount rose vs the last report: one more YouTube call to commentThreads
+     (allThreadsRelatedToChannelId=UCcalQfueS_fEg7jTnK4-F_g, maxResults=10,
+     fields=items(snippet(topLevelComment(snippet(textOriginal,authorDisplayName,videoId))))) and draft replies (never post them).
+4. **Research + next video**: web-search what is trending in the last 3 days in the US and India that fits the brand.
+   Pick ONE topic with a surprising fact from a credible source. Write `queue/<YYYY-MM-DD>-<slug>.json` for tomorrow,
+   copying the format of `queue/2026-12-06-stay-awake.json` (4-6 lines, 45-65 words total, hook in line 1, loop-back ending;
+   per line: text, mood shock|worried|sleepy|happy|neutral, one emoji prop, optional short pill, optional scene dark, highlight words).
+   Run `python pipeline/check_spec.py <file>`; if it fails, fix or pick another topic (max 3 tries).
+   Append `<date> | QUEUED | WonderToon AI | <topic> | <title>` to `state/topic-history.md`, commit + push.
+   The push starts GitHub Actions, which renders, runs QA and creates the release that the next run publishes.
+5. **Render health**: `gh api repos/arif8972/faceless-shorts-autopilot/actions/runs?per_page=3 --jq '.workflow_runs[]|[.name,.conclusion,.created_at]|@tsv'`.
+   If the last "Render Shorts" run failed, re-run failed jobs once:
+   `gh api -X POST repos/arif8972/faceless-shorts-autopilot/actions/runs/<id>/rerun-failed-jobs`, and report it.
+6. **Report**: write `/mnt/project-files/social-automation/reports/<IST date>.md` with: Summary (3 lines), Published today
+   (links), Analytics (table, change vs last report), Comments to answer (draft replies), Next video queued,
+   Problems (failed calls, QA failures, quotas), Usage (Zapier calls this run, month-to-date estimate from
+   `state/usage.json`, which you update: {"YYYY-MM": calls}). Also copy `state/topic-history.md` to
+   `/mnt/project-files/social-automation/topic-history.md`. End with a 2-line summary.
+
+## Never
+- Never post the same id twice to a platform: `publish_state.py` is the source of truth; never edit `done` by hand.
+- Never reply, like, delete or edit posts or comments. Never change account settings.
+- Never put secrets or tokens in the repo.
