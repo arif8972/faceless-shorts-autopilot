@@ -77,13 +77,19 @@
           "post_id": "18033010649921430",
           "url": "https://www.instagram.com/wondertoonai_world/",
           "at": "2026-12-06T13:23:10Z"
+        },
+        "facebook": {
+          "post_id": "2126404044683403",
+          "url": "https://www.facebook.com/1355663054306856/videos/2126404044683403",
+          "at": "2026-12-06T13:23:36Z"
         }
       },
       "fails": {
         "youtube": 1
       },
       "notified": {
-        "youtube:fail:2026-12-06T13:19:14Z": "2026-12-06T13:19:27Z"
+        "youtube:fail:2026-12-06T13:19:14Z": "2026-12-06T13:19:27Z",
+        "instagram:ok": "2026-12-06T13:23:36Z"
       },
       "errors": [
         {
