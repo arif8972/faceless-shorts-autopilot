@@ -40,7 +40,10 @@
           "at": "2026-12-06T02:21:49Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "instagram:ok": "2026-12-06T02:22:17Z",
+        "facebook:ok": "2026-12-06T02:22:17Z"
+      },
       "errors": []
     }
   },
