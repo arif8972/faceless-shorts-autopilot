@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-06-b-head-heat-myth",
+  "topic": "You lose most body heat through your head (myth, ~10%)",
+  "title": "Do You Really Lose Most Body Heat Through Your Head?",
+  "hooks": [
+    {"text": "Do you really lose most body heat through your head?", "style": "question"},
+    {"text": "Your hat isn't saving half your body heat.", "style": "myth-bust"},
+    {"text": "Only about 10% of your heat escapes your head.", "style": "shock-stat"}
+  ],
+  "hook_style": "question",
+  "category": "body-myth",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Do you really lose most body heat through your head?", "mood": "worried", "prop": "🧢", "pill": "MYTH?", "pill_color": "red", "highlight": ["MOST", "HEAD?"]},
+    {"text": "Nope. Your head is only about ten percent of your skin.", "mood": "shock", "prop": "🧠", "pill": "~10%", "highlight": ["NOPE.", "TEN"]},
+    {"text": "So it loses roughly ten percent of your heat, like any bare body part.", "mood": "neutral", "prop": "🌡️", "highlight": ["TEN", "HEAT,"]},
+    {"text": "The myth came from a 1950s army test where only heads were left bare.", "scene": "dark", "mood": "shock", "prop": "🪖", "pill": "1950s", "highlight": ["ARMY", "BARE."]},
+    {"text": "Your face just feels cold more, so your head isn't the big heat leak.", "mood": "happy", "prop": "🧣", "highlight": ["FEELS", "LEAK."]}
+  ],
+  "caption": "Your head loses only about 10% of your body heat, not half. 🧢❄️\nWhat do you always wear first when it gets cold? 👇",
+  "youtube_description": "Your head is roughly 10% of your body's surface area, so uncovered it loses about 7-10% of your body heat, the same as any other bare body part. The 'you lose most heat through your head' idea traces back to 1950s US military cold tests where volunteers wore arctic suits that covered everything except the head. The face and head are just more sensitive to cold, so it feels like more.\nSources: Vreeman & Carroll, 'Festive medical myths', BMJ 2008; Cleveland Clinic.",
+  "hashtags": ["#shorts", "#winter", "#bodyheat", "#mythbusting", "#humanbody", "#science", "#didyouknow", "#coldweather"],
+  "sources": [
+    "https://www.bmj.com/content/337/bmj.a2769",
+    "https://health.clevelandclinic.org/body-heat-loss/"
+  ]
+}
