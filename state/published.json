@@ -68,7 +68,22 @@
         "youtube:ok": "2026-12-06T07:49:46Z",
         "facebook:ok": "2026-12-06T07:49:46Z",
         "instagram:ok": "2026-12-06T07:49:46Z"
-      }
+      },
+      "errors": []
+    },
+    "2026-12-06-b-head-heat-myth": {
+      "done": {},
+      "fails": {
+        "youtube": 1
+      },
+      "notified": {},
+      "errors": [
+        {
+          "platform": "youtube",
+          "reason": "Zapier throttled (2 tries): This action has been throttled without retry",
+          "at": "2026-12-06T13:19:14Z"
+        }
+      ]
     }
   },
   "platforms": [
