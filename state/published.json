@@ -76,7 +76,9 @@
       "fails": {
         "youtube": 1
       },
-      "notified": {},
+      "notified": {
+        "youtube:fail:2026-12-06T13:19:14Z": "2026-12-06T13:19:27Z"
+      },
       "errors": [
         {
           "platform": "youtube",
