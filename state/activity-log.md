@@ -19,3 +19,4 @@
 2026-12-06 18:54 IST | evening | queued vitamin-c-cold | check_spec OK
 2026-12-06 18:57 IST | evening | render vitamin-c-cold | success, release ready
 2026-12-06 18:59 IST | evening | report written | reports/2026-12-06.md
+2026-12-06 23:41 IST | summary | daily summary email | sent (11 published, 1 failed)
