@@ -8,4 +8,5 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-06 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Staying awake 24 hours (17h awake = 2 drinks) | What happens if you stay awake for 24 hours?
 2026-12-06 | SUGGESTED | WonderToon AI (YT Mind Shadows, IG, FB) | Pruney fingers are nerves, same pattern every time | Why Your Fingers Wrinkle the Same Way Every Time
 2026-12-06 | SUGGESTED | WonderToon AI (YT Mind Shadows, IG, FB) | Cold makes you pee more (cold diuresis, kidneys) | Why Does Cold Weather Make You Pee More?
-2026-12-07 | QUEUED | WonderToon AI (YT Mind Shadows, IG, FB) | Delhi smog = cigarettes a day (PM2.5, lungs) [2026-12-07-delhi-smog] | What Happens When You Breathe Delhi's Smog?
+2026-12-06 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Delhi smog = cigarettes a day (PM2.5, lungs) [2026-12-07-delhi-smog] | What Happens When You Breathe Delhi's Smog?
+2026-12-06 | QUEUED | WonderToon AI (YT Mind Shadows, IG, FB) | You lose most body heat through your head (myth, ~10%) [2026-12-06-b-head-heat-myth] | Do You Really Lose Most Body Heat Through Your Head?
