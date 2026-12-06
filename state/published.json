@@ -80,7 +80,10 @@
           "reason": "Zapier throttled (2 tries): This action has been throttled without retry",
           "at": "2026-12-06T13:19:14Z"
         }
-      ]
+      ],
+      "notified": {
+        "youtube:fail:2026-12-06T13:19:14Z": "2026-12-06T13:19:27Z"
+      }
     }
   },
   "platforms": [
