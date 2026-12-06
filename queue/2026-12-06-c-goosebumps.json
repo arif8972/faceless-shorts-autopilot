@@ -1,0 +1,91 @@
+{
+  "id": "2026-12-06-c-goosebumps",
+  "topic": "Goosebumps: hair muscles + the same nerve activates hair stem cells (Harvard, Cell 2020, mice)",
+  "title": "Why Does Cold Give You Goosebumps?",
+  "category": "body-habit",
+  "hook_style": "question",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "hooks": [
+    {
+      "text": "Why does cold give you goosebumps?",
+      "style": "question"
+    },
+    {
+      "text": "Every hair on your body has its own muscle.",
+      "style": "shock-stat"
+    },
+    {
+      "text": "Goosebumps are a leftover from when we had fur.",
+      "style": "bold-claim"
+    }
+  ],
+  "lines": [
+    {
+      "text": "Why does cold give you goosebumps?",
+      "mood": "shock",
+      "prop": "🥶",
+      "pill": "BRRR",
+      "pill_color": "red",
+      "highlight": [
+        "GOOSEBUMPS?"
+      ]
+    },
+    {
+      "text": "Every hair on your skin has a tiny muscle that pulls it upright.",
+      "mood": "worried",
+      "prop": "💪",
+      "pill": "TINY MUSCLE",
+      "highlight": [
+        "MUSCLE",
+        "UPRIGHT."
+      ]
+    },
+    {
+      "text": "Our furry ancestors used it to fluff up fur and trap warm air.",
+      "mood": "neutral",
+      "prop": "🐒",
+      "highlight": [
+        "FUR",
+        "WARM"
+      ]
+    },
+    {
+      "text": "In mice, that same nerve even wakes stem cells that grow new hair.",
+      "scene": "dark",
+      "mood": "shock",
+      "prop": "🔬",
+      "pill": "STEM CELLS",
+      "pill_color": "red",
+      "highlight": [
+        "STEM",
+        "HAIR."
+      ]
+    },
+    {
+      "text": "So every goosebump is a leftover from when we wore fur.",
+      "mood": "happy",
+      "prop": "🧥",
+      "highlight": [
+        "GOOSEBUMP",
+        "FUR."
+      ]
+    }
+  ],
+  "caption": "Every hair on your skin has its own tiny muscle. Goosebumps are your body trying to fluff up fur you no longer have 🥶\nDo you get goosebumps from music too? 👇",
+  "youtube_description": "Goosebumps happen when tiny arrector pili muscles pull each hair upright, a reflex our furry ancestors used to trap warm air. A 2020 Harvard study in mice found the same sympathetic nerve also activates hair follicle stem cells, so prolonged cold can trigger new hair growth.\nSource: Shwartz et al., Cell 2020 (Harvard Stem Cell Institute).",
+  "hashtags": [
+    "#shorts",
+    "#goosebumps",
+    "#humanbody",
+    "#science",
+    "#cold",
+    "#didyouknow",
+    "#biology",
+    "#facts"
+  ],
+  "sources": [
+    "https://www.cell.com/cell/fulltext/S0092-8674(20)30690-6",
+    "https://news.harvard.edu/gazette/story/2020/07/why-do-we-get-goosebumps/"
+  ]
+}
