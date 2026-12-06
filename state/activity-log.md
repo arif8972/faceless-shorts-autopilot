@@ -15,3 +15,4 @@
 2026-12-06 13:22 IST | build session | goosebumps published YT MIf6ZxfaySo, FB 1674107314216871, IG 18083128475742215 (IG retry after processing) + 3 emails | verified live
 2026-12-06 18:50 IST | evening | YT upload head-heat-myth | FAIL Zapier throttled x2
 2026-12-06 18:57 IST | evening | IG publish head-heat-myth | OK 18033010649921430 (after 1 processing retry)
+2026-12-06 18:59 IST | evening | FB publish head-heat-myth | OK 2126404044683403; IG email sent
