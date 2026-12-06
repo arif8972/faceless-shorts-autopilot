@@ -39,12 +39,13 @@ Times are IST (Asia/Kolkata).
 
 ## Errors and fixes (do not repeat)
 - Instagram "Video is still processing": wait 3 min, check the media list, retry once.
-- delhi-smog Instagram: the first attempt hit that error. At 4:58 AM on 6 Dec it was confirmed NOT live, so it is safe to publish. Facebook not attempted yet.
+- delhi-smog Instagram hit "still processing" twice (6 Dec 4:5x and 7:48 AM); both times the 3-min wait + one retry worked. Expect it on every Reel.
 - A YouTube "Deleted video" SpE2gkWFVoc appeared around 4:06 AM on 6 Dec. Unexplained; the owner was told.
 - WhatsApp Business send failed ("Object ... does not exist or missing permissions"); integration disabled.
 - Gmail attachments must be files under /home/claude (not /tmp); notices put them in .notify/.
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- delhi-smog: Instagram and Facebook (next run).
+- 6 Dec, 7:51 AM: delhi-smog now on Instagram (17991248058289734, after one "still processing" retry) and Facebook (2405943183485595). Done on all 3 platforms.
+- Evening run (6 Dec, 6:47 PM): publish 2026-12-06-b-head-heat-myth (rendered, QA passed, release ready) and queue the next video (next slot 2026-12-07-a).
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.
