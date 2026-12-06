@@ -11,3 +11,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-06 | PUBLISHED | WonderToon AI (YT Mind Shadows, IG, FB) | Delhi smog = cigarettes a day (PM2.5, lungs) [2026-12-07-delhi-smog] | What Happens When You Breathe Delhi's Smog?
 2026-12-06 | QUEUED | WonderToon AI (YT Mind Shadows, IG, FB) | You lose most body heat through your head (myth, ~10%) [2026-12-06-b-head-heat-myth] | Do You Really Lose Most Body Heat Through Your Head?
 2026-12-06 | QUEUED | WonderToon AI | Goosebumps: hair muscles + nerve wakes hair stem cells (Cell 2020) | Why Does Cold Give You Goosebumps?
+2026-12-06 | QUEUED | WonderToon AI | Vitamin C doesn't prevent colds (Cochrane: only ~8% shorter in adults) [2026-12-07-a-vitamin-c-cold] | Does Vitamin C Really Stop a Cold?

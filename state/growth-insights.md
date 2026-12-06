@@ -1,4 +1,4 @@
-# Growth insights (auto-generated 06 Dec 2026 13:12 IST)
+# Growth insights (auto-generated 06 Dec 2026 18:54 IST)
 Videos with 24h/72h data: 1. Confidence: LOW (fewer than 3 videos per group: treat as hints, not rules).
 
 ## Patterns (views at 72h, else 24h)

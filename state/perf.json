@@ -13,6 +13,12 @@
      1492,
      15,
      1
+    ],
+    [
+     "2026-12-06T13:24:03Z",
+     1508,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -48,6 +54,12 @@
      1303,
      14,
      0
+    ],
+    [
+     "2026-12-06T13:24:03Z",
+     1345,
+     14,
+     0
     ]
    ],
    "checkpoints": {},
@@ -75,6 +87,12 @@
      "2026-12-06T02:22:30Z",
      932,
      8,
+     0
+    ],
+    [
+     "2026-12-06T13:24:03Z",
+     1371,
+     6,
      0
     ]
    ],
@@ -111,6 +129,12 @@
      819,
      11,
      0
+    ],
+    [
+     "2026-12-06T13:24:03Z",
+     1161,
+     9,
+     0
     ]
    ],
    "checkpoints": {},
@@ -132,6 +156,34 @@
     "publish_hour_ist": 4
    },
    "title": "What Happens When You Breathe Delhi's Smog?"
+  },
+  "MIf6ZxfaySo": {
+   "snaps": [
+    [
+     "2026-12-06T13:24:03Z",
+     912,
+     7,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-06-c-goosebumps",
+   "published_at": "2026-12-06T07:45:36Z",
+   "features": {
+    "topic": "Goosebumps: hair muscles + the same nerve activates hair stem cells (Harvard, Cell 2020, mice)",
+    "category": "body-habit",
+    "hook_style": "question",
+    "hook": "Why does cold give you goosebumps?",
+    "structure": "hook-facts-loop",
+    "words": 56,
+    "lines": 5,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 13
+   },
+   "title": "Why Does Cold Give You Goosebumps?"
   }
  },
  "audience": {},
