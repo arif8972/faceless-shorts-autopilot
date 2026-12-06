@@ -72,7 +72,13 @@
       "errors": []
     },
     "2026-12-06-b-head-heat-myth": {
-      "done": {},
+      "done": {
+        "instagram": {
+          "post_id": "18033010649921430",
+          "url": "https://www.instagram.com/wondertoonai_world/",
+          "at": "2026-12-06T13:23:10Z"
+        }
+      },
       "fails": {
         "youtube": 1
       },
