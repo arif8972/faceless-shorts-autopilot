@@ -46,6 +46,7 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 6 Dec, 7:51 AM: delhi-smog now on Instagram (17991248058289734, after one "still processing" retry) and Facebook (2405943183485595). Done on all 3 platforms.
-- Evening run (6 Dec, 6:47 PM): publish 2026-12-06-b-head-heat-myth (rendered, QA passed, release ready) and queue the next video (next slot 2026-12-07-a).
+- 6 Dec, 6:53 PM: head-heat-myth live on Instagram (18033010649921430) and Facebook (2126404044683403). YouTube upload FAILED twice with Zapier "This action has been throttled without retry" (YouTube stats reads still worked). publish_state still lists youtube as todo, so the next run retries it first.
+- Instagram also shows 3 Reels posted outside this pipeline on 6 Dec (fire safety 2:26 PM, hot sauce 4:47 PM, thin ice 5:33 PM IST). Not ours; likely another tool. May explain the YouTube upload throttle if that tool also uploads to YouTube.
+- Morning run (7 Dec, 7:47 AM): retry head-heat-myth on YouTube, then publish 2026-12-07-a-vitamin-c-cold (rendered, QA passed, release ready; shock-stat hook for experiment hook-style-1). Queue the next video (next slot 2026-12-07-b). Note 2026-12-07-delhi-smog.json is an old file name, already published.
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.
