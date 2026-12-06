@@ -12,3 +12,4 @@
 2026-12-06 07:54 IST | morning | render head-heat-myth | success, release ready
 2026-12-06 07:55 IST | morning | report written | reports/2026-12-06.md
 2026-12-06 13:20 IST | build session | queued goosebumps (owner request: make + upload now) | check_spec OK
+2026-12-06 13:22 IST | build session | goosebumps published YT MIf6ZxfaySo, FB 1674107314216871, IG 18083128475742215 (IG retry after processing) + 3 emails | verified live
