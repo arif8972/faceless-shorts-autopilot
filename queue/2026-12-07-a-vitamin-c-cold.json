@@ -1,0 +1,29 @@
+{
+  "id": "2026-12-07-a-vitamin-c-cold",
+  "topic": "Vitamin C doesn't prevent colds (Cochrane: only ~8% shorter in adults)",
+  "title": "Does Vitamin C Really Stop a Cold?",
+  "hooks": [
+    {"text": "Vitamin C shortens your cold by just 8 percent.", "style": "shock-stat"},
+    {"text": "Does vitamin C really stop a cold?", "style": "question"},
+    {"text": "Orange juice won't stop your cold.", "style": "myth-bust"}
+  ],
+  "hook_style": "shock-stat",
+  "category": "body-myth",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Vitamin C shortens your cold by just 8 percent.", "mood": "shock", "prop": "🍊", "pill": "8%", "pill_color": "red", "highlight": ["JUST", "8"]},
+    {"text": "In 29 trials, daily pills didn't stop most people catching one.", "mood": "worried", "prop": "💊", "pill": "29 TRIALS", "highlight": ["DIDN'T", "STOP"]},
+    {"text": "Taking it after you start sniffling showed no clear benefit.", "scene": "dark", "mood": "sleepy", "prop": "🤧", "highlight": ["AFTER", "NO"]},
+    {"text": "Twist: marathon runners and soldiers in the cold caught half as many.", "mood": "happy", "prop": "🏃", "pill": "HALF", "highlight": ["TWIST:", "HALF"]},
+    {"text": "For everyone else, that's about 8 percent.", "mood": "neutral", "prop": "🍊", "highlight": ["EVERYONE", "8"]}
+  ],
+  "caption": "Vitamin C won't stop most colds. It only makes them about 8% shorter. 🍊🤧\nWhat's your go-to when a cold starts? 👇",
+  "youtube_description": "A Cochrane review of 29 trials (11,306 people) found regular vitamin C did not reduce how often the general population catches colds. It shortened colds by about 8% in adults and 14% in children, and taking it only after symptoms start showed no consistent benefit. The exception: people under heavy physical stress, such as marathon runners, skiers and soldiers in sub-arctic exercises, had about half the risk of colds.\nSource: Hemilä & Chalker, Cochrane Database of Systematic Reviews, 2013 (CD000980).",
+  "hashtags": ["#shorts", "#vitaminc", "#commoncold", "#mythbusting", "#fluseason", "#science", "#didyouknow", "#health"],
+  "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/23440782/",
+    "https://www.cochrane.org/CD000980/ARI_vitamin-c-for-preventing-and-treating-the-common-cold"
+  ]
+}
