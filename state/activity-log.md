@@ -5,3 +5,5 @@
 2026-12-06 04:47 | build session | Gmail notification test | delivered to inbox
 2026-12-06 04:54 | build session | Growth Intelligence Agent + weekly report test | delivered
 2026-12-06 05:05 | build session | memory, 2-a-day schedule, daily summary email | configured
+2026-12-06 07:51 IST | morning | instagram delhi-smog | ok 17991248058289734 (retry after processing error)
+2026-12-06 07:51 IST | morning | facebook delhi-smog | ok 2405943183485595
