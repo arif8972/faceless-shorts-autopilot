@@ -21,3 +21,4 @@
 2026-12-06 18:59 IST | evening | report written | reports/2026-12-06.md
 2026-12-06 23:41 IST | summary | daily summary email | sent (11 published, 1 failed)
 2026-12-07 07:49 IST | morning | publish head-heat-myth youtube | ok c02yGBA_48A
+2026-12-07 07:50 IST | morning | publish vitamin-c-cold youtube | ok RMdIxgJ7FdE
