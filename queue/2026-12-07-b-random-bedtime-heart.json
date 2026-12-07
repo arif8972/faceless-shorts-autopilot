@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-07-b-random-bedtime-heart",
+  "topic": "Irregular bedtimes raise heart attack/stroke risk 26% (UK Biobank, 72,269 adults)",
+  "title": "What Happens When You Sleep at Random Times?",
+  "hooks": [
+    {"text": "Random bedtimes raise heart attack and stroke risk 26 percent.", "style": "shock-stat"},
+    {"text": "Does going to bed at random times hurt your heart?", "style": "question"},
+    {"text": "Eight hours of sleep isn't enough on its own.", "style": "myth-bust"}
+  ],
+  "hook_style": "shock-stat",
+  "category": "body-habit",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Random bedtimes raise heart attack and stroke risk 26 percent.", "mood": "shock", "prop": "❤️", "pill": "26%", "pill_color": "red", "highlight": ["RANDOM", "26"]},
+    {"text": "Scientists tracked 72,000 adults wearing sleep trackers for a week.", "mood": "neutral", "prop": "⌚", "pill": "72,000", "highlight": ["72,000", "TRACKERS"]},
+    {"text": "Then they followed their hearts for about eight years.", "scene": "dark", "mood": "worried", "prop": "🫀", "highlight": ["EIGHT", "YEARS"]},
+    {"text": "Twist: the most irregular sleepers stayed at risk even with enough hours.", "mood": "shock", "prop": "🛏️", "pill": "TWIST", "highlight": ["TWIST:", "ENOUGH"]},
+    {"text": "Your body clock wants the same bedtime, even on weekends.", "scene": "dark", "mood": "sleepy", "prop": "🌙", "highlight": ["SAME", "WEEKENDS"]},
+    {"text": "Because random bedtimes mean that 26 percent risk.", "mood": "worried", "prop": "❤️", "highlight": ["RANDOM", "26"]}
+  ],
+  "caption": "Going to bed at random times was linked to 26% higher heart attack and stroke risk, even with enough sleep. 🌙❤️\nWhat time did you sleep last night? 👇",
+  "youtube_description": "A study of 72,269 UK adults (aged 40-79) wore wrist trackers for 7 days to measure how regular their sleep was, then were followed for about 8 years. The most irregular sleepers had a 26% higher risk of major cardiovascular events such as heart attack and stroke than regular sleepers, and getting the recommended 7-9 hours did not offset that risk for them. Keeping a consistent bedtime and wake time, weekends included, supports your body clock.\nSource: Chaput et al., Journal of Epidemiology & Community Health, 2024 (UK Biobank).",
+  "hashtags": ["#shorts", "#sleep", "#hearthealth", "#bodyclock", "#humanbody", "#science", "#didyouknow", "#health"],
+  "sources": [
+    "https://www.ukbiobank.ac.uk/publications/sleep-regularity-and-major-adverse-cardiovascular-events-a-device-based-prospective-study-in-72-269-uk-adults/",
+    "https://www.healthline.com/health-news/irregular-sleep-wake-cycles-heart-attack-stroke-risk"
+  ]
+}

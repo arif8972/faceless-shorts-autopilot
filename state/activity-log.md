@@ -23,3 +23,5 @@
 2026-12-07 07:49 IST | morning | publish head-heat-myth youtube | ok c02yGBA_48A
 2026-12-07 07:50 IST | morning | publish vitamin-c-cold youtube | ok RMdIxgJ7FdE
 2026-12-07 07:55 IST | morning | publish vitamin-c-cold instagram | ok 18136016059835173 (after 1 processing retry)
+2026-12-07 07:56 IST | morning | email notices | NOT sent: Gmail connector sign-in expired (3 queued)
+2026-12-07 08:05 IST | morning | queue 2026-12-07-b-random-bedtime-heart | check_spec OK, pushed for render
