@@ -30,3 +30,4 @@
 2026-12-07 18:58 IST | evening | instagram random-bedtime-heart | ok 18085151624711724 (after 3-min processing retry)
 2026-12-07 18:53 IST | evening | youtube random-bedtime-heart | Zapier throttled, retrying once
 2026-12-07 19:00 IST | evening | youtube random-bedtime-heart | FAIL Zapier throttled twice; next run retries
+2026-12-07 19:10 IST | evening | queued 2026-12-08-a-brain-energy | check_spec OK
