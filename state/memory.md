@@ -46,8 +46,9 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 7 Dec morning run (7:47 AM): head-heat-myth now live on YouTube (c02yGBA_48A), so it is done on all 3 platforms. vitamin-c-cold live on YouTube (RMdIxgJ7FdE) and Instagram (18136016059835173, after the usual 3-min "still processing" retry). Its Facebook post was held back to stay within 3 publish calls per run: the evening run publishes it first (publish_state lists facebook as todo).
-- Gmail connector sign-in has EXPIRED, so no email notices went out this morning; 3 are queued in `publish_state.py notices` (head-heat-myth YouTube, vitamin-c-cold YouTube + Instagram). They send automatically once the owner reconnects Gmail on claude.ai (Settings, Connectors).
-- Queued 2026-12-07-b-random-bedtime-heart (shock-stat hook, experiment hook-style-1, body-habit); render started 8:00 AM. Evening run (6:47 PM): Facebook for vitamin-c-cold, then publish random-bedtime-heart, queue 2026-12-08-a.
-- Zapier showed another YouTube stats call about 20 min before this run (7:32 AM), not from this pipeline. Instagram also had 3 outside Reels on 6 Dec. Another tool may be sharing the Zapier account.
+- 7 Dec evening run (6:47 PM): vitamin-c-cold Facebook posted (4687732514837829), so it is done on all 3 platforms. random-bedtime-heart live on Instagram (18085151624711724, after the usual 3-min "still processing" retry). Its YouTube upload was THROTTLED by Zapier twice ("This action has been throttled without retry"), recorded as fail #1; Facebook not tried (3-call budget). Morning run 8 Dec: retry YouTube first, then Facebook for random-bedtime-heart, then publish brain-energy if budget allows (max 3 publish calls).
+- If YouTube is throttled again on 8 Dec, tell the owner: likely a Zapier Free rate/flood limit on YouTube uploads, possibly from another tool sharing the Zapier account.
+- Gmail connector sign-in still EXPIRED: email notices are queued in `publish_state.py notices` and send once the owner reconnects Gmail on claude.ai (Settings, Connectors).
+- Queued 2026-12-08-a-brain-energy (shock-stat hook, experiment hook-style-1, brain-mind); render started 6:54 PM.
+- An outside Reel (17968776780237375, 3:52 PM IST 7 Dec) appeared on Instagram, not from this pipeline. Zapier/Instagram may be shared with another tool.
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.

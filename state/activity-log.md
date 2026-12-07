@@ -26,8 +26,9 @@
 2026-12-07 07:56 IST | morning | email notices | NOT sent: Gmail connector sign-in expired (3 queued)
 2026-12-07 08:05 IST | morning | queue 2026-12-07-b-random-bedtime-heart | check_spec OK, pushed for render
 2026-12-07 08:10 IST | morning | report + memory | written; render in progress
-2026-12-07 18:52 IST | evening | facebook vitamin-c-cold | ok 4687732514837829
-2026-12-07 18:58 IST | evening | instagram random-bedtime-heart | ok 18085151624711724 (after 3-min processing retry)
-2026-12-07 18:53 IST | evening | youtube random-bedtime-heart | Zapier throttled, retrying once
-2026-12-07 19:00 IST | evening | youtube random-bedtime-heart | FAIL Zapier throttled twice; next run retries
-2026-12-07 19:10 IST | evening | queued 2026-12-08-a-brain-energy | check_spec OK
+2026-12-07 18:49 IST | evening | facebook vitamin-c-cold | ok 4687732514837829
+2026-12-07 18:52 IST | evening | instagram random-bedtime-heart | ok 18085151624711724 (after 3-min processing retry)
+2026-12-07 18:49 IST | evening | youtube random-bedtime-heart | Zapier throttled, retrying once
+2026-12-07 18:52 IST | evening | youtube random-bedtime-heart | FAIL Zapier throttled twice; next run retries
+2026-12-07 18:54 IST | evening | queued 2026-12-08-a-brain-energy | check_spec OK
+2026-12-07 18:57 IST | evening | report + memory | written; render in progress
