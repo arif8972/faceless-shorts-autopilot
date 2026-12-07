@@ -133,7 +133,17 @@
           "url": "https://www.instagram.com/wondertoonai_world/",
           "at": "2026-12-07T13:22:48Z"
         }
-      }
+      },
+      "fails": {
+        "youtube": 1
+      },
+      "errors": [
+        {
+          "platform": "youtube",
+          "reason": "Zapier throttled the upload twice ('throttled without retry')",
+          "at": "2026-12-07T13:23:01Z"
+        }
+      ]
     }
   },
   "platforms": [
