@@ -13,3 +13,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-06 | QUEUED | WonderToon AI | Goosebumps: hair muscles + nerve wakes hair stem cells (Cell 2020) | Why Does Cold Give You Goosebumps?
 2026-12-06 | QUEUED | WonderToon AI | Vitamin C doesn't prevent colds (Cochrane: only ~8% shorter in adults) [2026-12-07-a-vitamin-c-cold] | Does Vitamin C Really Stop a Cold?
 2026-12-07 | QUEUED | WonderToon AI | Irregular bedtimes raise heart attack/stroke risk 26% (UK Biobank) [2026-12-07-b-random-bedtime-heart] | What Happens When You Sleep at Random Times?
+2026-12-08 | QUEUED | WonderToon AI | Brain is 2% of body weight but burns 20% of energy; thinking adds <5% (PNAS 2002) [2026-12-08-a-brain-energy] | Why Does Your Brain Burn So Much Energy?

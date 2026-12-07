@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-08-a-brain-energy",
+  "topic": "Brain is ~2% of body weight but uses ~20% of energy; hard thinking adds <5% (Raichle & Gusnard, PNAS 2002)",
+  "title": "Why Does Your Brain Burn So Much Energy?",
+  "hooks": [
+    {"text": "Your brain burns 20 percent of your body's energy.", "style": "shock-stat"},
+    {"text": "Why does your tiny brain eat so much energy?", "style": "question"},
+    {"text": "Thinking hard barely burns any extra calories.", "style": "myth-bust"}
+  ],
+  "hook_style": "shock-stat",
+  "category": "brain-mind",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Your brain burns 20 percent of your body's energy.", "mood": "shock", "prop": "🧠", "pill": "20%", "pill_color": "red", "highlight": ["BRAIN", "20"]},
+    {"text": "Yet it's only about 2 percent of your body weight.", "mood": "neutral", "prop": "⚖️", "pill": "2%", "highlight": ["2", "WEIGHT"]},
+    {"text": "It never switches off, not even while you sleep.", "scene": "dark", "mood": "sleepy", "prop": "🌙", "highlight": ["NEVER", "SLEEP"]},
+    {"text": "Twist: cramming for finals adds less than 5 percent more.", "mood": "shock", "prop": "📚", "pill": "TWIST", "highlight": ["TWIST:", "5"]},
+    {"text": "Most of it powers nonstop background signals between neurons.", "scene": "dark", "mood": "worried", "prop": "⚡", "highlight": ["NONSTOP", "NEURONS"]},
+    {"text": "So resting or cramming, your brain still burns 20 percent.", "mood": "happy", "prop": "🧠", "highlight": ["STILL", "20"]}
+  ],
+  "caption": "Your brain is just 2% of your body but burns about 20% of its energy, and hard thinking adds less than 5% more. 🧠⚡\nWhen does your brain feel most tired? 👇",
+  "youtube_description": "The adult human brain makes up about 2% of body weight but accounts for about 20% of the oxygen, and so the calories, your body uses at rest. Most of that energy goes to the brain's constant background (intrinsic) activity, so focused tasks like studying raise its energy use only slightly, typically by less than 5% above baseline.\nSource: Raichle & Gusnard, 'Appraising the brain's energy budget', PNAS, 2002.",
+  "hashtags": ["#shorts", "#brain", "#neuroscience", "#finalsweek", "#humanbody", "#science", "#didyouknow", "#mindblown"],
+  "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC124895",
+    "https://profiles.wustl.edu/en/publications/appraising-the-brains-energy-budget/"
+  ]
+}
