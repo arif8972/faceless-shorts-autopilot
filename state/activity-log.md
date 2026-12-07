@@ -27,3 +27,5 @@
 2026-12-07 08:05 IST | morning | queue 2026-12-07-b-random-bedtime-heart | check_spec OK, pushed for render
 2026-12-07 08:10 IST | morning | report + memory | written; render in progress
 2026-12-07 18:52 IST | evening | facebook vitamin-c-cold | ok 4687732514837829
+2026-12-07 18:58 IST | evening | instagram random-bedtime-heart | ok 18085151624711724 (after 3-min processing retry)
+2026-12-07 18:53 IST | evening | youtube random-bedtime-heart | Zapier throttled, retrying once
