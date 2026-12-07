@@ -19,6 +19,12 @@
      1508,
      15,
      1
+    ],
+    [
+     "2026-12-07T02:22:30Z",
+     1516,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -60,9 +66,22 @@
      1345,
      14,
      0
+    ],
+    [
+     "2026-12-07T02:22:30Z",
+     1445,
+     14,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 1445,
+     "likes": 14,
+     "comments": 0,
+     "age_h": 33.2
+    }
+   },
    "features": {
     "topic": "Holding in a sneeze",
     "category": "body-habit",
@@ -94,9 +113,22 @@
      1371,
      6,
      0
+    ],
+    [
+     "2026-12-07T02:22:30Z",
+     1354,
+     6,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 1354,
+     "likes": 6,
+     "comments": 0,
+     "age_h": 27.9
+    }
+   },
    "vid": "2026-12-06-stay-awake",
    "published_at": "2026-12-05T22:27:33Z",
    "features": {
@@ -135,9 +167,22 @@
      1161,
      9,
      0
+    ],
+    [
+     "2026-12-07T02:22:30Z",
+     1158,
+     9,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 1158,
+     "likes": 9,
+     "comments": 0,
+     "age_h": 27.7
+    }
+   },
    "vid": "2026-12-07-delhi-smog",
    "published_at": "2026-12-05T22:42:59Z",
    "features": {
@@ -164,6 +209,12 @@
      912,
      7,
      0
+    ],
+    [
+     "2026-12-07T02:22:30Z",
+     939,
+     7,
+     0
     ]
    ],
    "checkpoints": {},
@@ -184,6 +235,62 @@
     "publish_hour_ist": 13
    },
    "title": "Why Does Cold Give You Goosebumps?"
+  },
+  "c02yGBA_48A": {
+   "snaps": [
+    [
+     "2026-12-07T02:22:30Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-06-b-head-heat-myth",
+   "published_at": "2026-12-07T02:18:25Z",
+   "features": {
+    "topic": "You lose most body heat through your head (myth, ~10%)",
+    "category": "body-myth",
+    "hook_style": "question",
+    "hook": "Do you really lose most body heat through your head?",
+    "structure": "hook-facts-loop",
+    "words": 63,
+    "lines": 5,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "Do You Really Lose Most Body Heat Through Your Head?"
+  },
+  "RMdIxgJ7FdE": {
+   "snaps": [
+    [
+     "2026-12-07T02:22:30Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-07-a-vitamin-c-cold",
+   "published_at": "2026-12-07T02:18:35Z",
+   "features": {
+    "topic": "Vitamin C doesn't prevent colds (Cochrane: only ~8% shorter in adults)",
+    "category": "body-myth",
+    "hook_style": "shock-stat",
+    "hook": "Vitamin C shortens your cold by just 8 percent.",
+    "structure": "hook-facts-loop",
+    "words": 49,
+    "lines": 5,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "Does Vitamin C Really Stop a Cold?"
   }
  },
  "audience": {},
