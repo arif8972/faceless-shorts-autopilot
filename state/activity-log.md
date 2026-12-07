@@ -32,3 +32,4 @@
 2026-12-07 18:52 IST | evening | youtube random-bedtime-heart | FAIL Zapier throttled twice; next run retries
 2026-12-07 18:54 IST | evening | queued 2026-12-08-a-brain-energy | check_spec OK
 2026-12-07 18:57 IST | evening | report + memory | written; render in progress
+2026-12-07 23:42 IST | summary | daily summary email | NOT sent: Gmail connector sign-in expired; already_sent stays false
