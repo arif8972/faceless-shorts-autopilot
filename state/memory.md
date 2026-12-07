@@ -46,7 +46,8 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 6 Dec, 6:53 PM: head-heat-myth live on Instagram (18033010649921430) and Facebook (2126404044683403). YouTube upload FAILED twice with Zapier "This action has been throttled without retry" (YouTube stats reads still worked). publish_state still lists youtube as todo, so the next run retries it first.
-- Instagram also shows 3 Reels posted outside this pipeline on 6 Dec (fire safety 2:26 PM, hot sauce 4:47 PM, thin ice 5:33 PM IST). Not ours; likely another tool. May explain the YouTube upload throttle if that tool also uploads to YouTube.
-- Morning run (7 Dec, 7:47 AM): retry head-heat-myth on YouTube, then publish 2026-12-07-a-vitamin-c-cold (rendered, QA passed, release ready; shock-stat hook for experiment hook-style-1). Queue the next video (next slot 2026-12-07-b). Note 2026-12-07-delhi-smog.json is an old file name, already published.
+- 7 Dec morning run (7:47 AM): head-heat-myth now live on YouTube (c02yGBA_48A), so it is done on all 3 platforms. vitamin-c-cold live on YouTube (RMdIxgJ7FdE) and Instagram (18136016059835173, after the usual 3-min "still processing" retry). Its Facebook post was held back to stay within 3 publish calls per run: the evening run publishes it first (publish_state lists facebook as todo).
+- Gmail connector sign-in has EXPIRED, so no email notices went out this morning; 3 are queued in `publish_state.py notices` (head-heat-myth YouTube, vitamin-c-cold YouTube + Instagram). They send automatically once the owner reconnects Gmail on claude.ai (Settings, Connectors).
+- Queued 2026-12-07-b-random-bedtime-heart (shock-stat hook, experiment hook-style-1, body-habit); render started 8:00 AM. Evening run (6:47 PM): Facebook for vitamin-c-cold, then publish random-bedtime-heart, queue 2026-12-08-a.
+- Zapier showed another YouTube stats call about 20 min before this run (7:32 AM), not from this pipeline. Instagram also had 3 outside Reels on 6 Dec. Another tool may be sharing the Zapier account.
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.
