@@ -135,7 +135,16 @@
         }
       },
       "notified": {},
-      "errors": []
+      "errors": [
+        {
+          "platform": "youtube",
+          "reason": "Zapier throttled the upload twice ('throttled without retry')",
+          "at": "2026-12-07T13:23:01Z"
+        }
+      ],
+      "fails": {
+        "youtube": 1
+      }
     }
   },
   "platforms": [
