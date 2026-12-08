@@ -37,6 +37,12 @@
      1529,
      15,
      1
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -102,6 +108,12 @@
      1454,
      14,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     1455,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -159,6 +171,12 @@
     [
      "2026-12-08T02:21:48Z",
      1375,
+     6,
+     0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     1379,
      6,
      0
     ]
@@ -227,6 +245,12 @@
      1222,
      9,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     1224,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -281,6 +305,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -327,6 +357,12 @@
      "2026-12-08T02:21:48Z",
      887,
      13,
+     0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     1030,
+     14,
      0
     ]
    ],
@@ -375,6 +411,12 @@
      774,
      5,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     785,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -410,6 +452,12 @@
      0,
      0,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     914,
+     7,
+     0
     ]
    ],
    "checkpoints": {},
@@ -438,6 +486,12 @@
      0,
      0,
      0
+    ],
+    [
+     "2026-12-08T13:22:45Z",
+     922,
+     4,
+     0
     ]
    ],
    "checkpoints": {},
@@ -458,6 +512,34 @@
     "publish_hour_ist": 7
    },
    "title": "Why Does Your Brain Burn So Much Energy?"
+  },
+  "tLixvRY7f5M": {
+   "snaps": [
+    [
+     "2026-12-08T13:22:45Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-08-b-walk-break-sugar",
+   "published_at": "2026-12-08T13:22:29Z",
+   "features": {
+    "topic": "5-minute walks every 30 min of sitting cut post-meal blood sugar spikes 58% and lowered blood pressure 4-5 mmHg (Columbia, Diaz et al., Med Sci Sports Exerc 2023)",
+    "category": "body-habit",
+    "hook_style": "shock-stat",
+    "hook": "A 5-minute walk cut blood sugar spikes by 58 percent.",
+    "structure": "hook-facts-loop",
+    "words": 58,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 4,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 18
+   },
+   "title": "What Happens When You Sit All Day?"
   }
  },
  "audience": {},

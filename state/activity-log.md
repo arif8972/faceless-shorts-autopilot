@@ -42,3 +42,4 @@
 2026-12-08 18:55 IST | evening | publish brain-energy instagram | ok 18455002588121040 (after 1 processing retry)
 2026-12-08 18:57 IST | evening | publish brain-energy facebook | ok 1826683535246385
 2026-12-08 18:53 IST | evening | publish walk-break-sugar youtube | ok tLixvRY7f5M
+2026-12-08 19:02 IST | evening | queued 2026-12-09-a-doorway-forget (question hook, brain-mind, hook-style-1) | check_spec OK
