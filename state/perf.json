@@ -31,6 +31,12 @@
      1520,
      15,
      1
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     1529,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -39,6 +45,12 @@
      "likes": 15,
      "comments": 1,
      "age_h": 28.7
+    },
+    "72h": {
+     "views": 1529,
+     "likes": 15,
+     "comments": 1,
+     "age_h": 79.6
     }
    },
    "features": {
@@ -82,6 +94,12 @@
     [
      "2026-12-07T13:23:16Z",
      1448,
+     14,
+     0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     1454,
      14,
      0
     ]
@@ -135,6 +153,12 @@
     [
      "2026-12-07T13:23:16Z",
      1372,
+     6,
+     0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     1375,
      6,
      0
     ]
@@ -197,6 +221,12 @@
      1222,
      9,
      0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     1222,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -245,6 +275,12 @@
      940,
      7,
      0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -286,9 +322,22 @@
      885,
      12,
      0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     887,
+     13,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 887,
+     "likes": 13,
+     "comments": 0,
+     "age_h": 24.1
+    }
+   },
    "vid": "2026-12-06-b-head-heat-myth",
    "published_at": "2026-12-07T02:18:25Z",
    "features": {
@@ -320,9 +369,22 @@
      716,
      5,
      0
+    ],
+    [
+     "2026-12-08T02:21:48Z",
+     774,
+     5,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 774,
+     "likes": 5,
+     "comments": 0,
+     "age_h": 24.1
+    }
+   },
    "vid": "2026-12-07-a-vitamin-c-cold",
    "published_at": "2026-12-07T02:18:35Z",
    "features": {
@@ -340,6 +402,62 @@
     "publish_hour_ist": 7
    },
    "title": "Does Vitamin C Really Stop a Cold?"
+  },
+  "r8SoIiwt6sw": {
+   "snaps": [
+    [
+     "2026-12-08T02:21:48Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-07-b-random-bedtime-heart",
+   "published_at": "2026-12-08T02:19:27Z",
+   "features": {
+    "topic": "Irregular bedtimes raise heart attack/stroke risk 26% (UK Biobank, 72,269 adults)",
+    "category": "body-habit",
+    "hook_style": "shock-stat",
+    "hook": "Random bedtimes raise heart attack and stroke risk 26 percent.",
+    "structure": "hook-facts-loop",
+    "words": 59,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "What Happens When You Sleep at Random Times?"
+  },
+  "MQsu_hIA4m0": {
+   "snaps": [
+    [
+     "2026-12-08T02:21:48Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-08-a-brain-energy",
+   "published_at": "2026-12-08T02:21:29Z",
+   "features": {
+    "topic": "Brain is ~2% of body weight but uses ~20% of energy; hard thinking adds <5% (Raichle & Gusnard, PNAS 2002)",
+    "category": "brain-mind",
+    "hook_style": "shock-stat",
+    "hook": "Your brain burns 20 percent of your body's energy.",
+    "structure": "hook-facts-loop",
+    "words": 57,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "Why Does Your Brain Burn So Much Energy?"
   }
  },
  "audience": {},
