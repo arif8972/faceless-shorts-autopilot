@@ -46,9 +46,9 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 7 Dec evening run (6:47 PM): vitamin-c-cold Facebook posted (4687732514837829), so it is done on all 3 platforms. random-bedtime-heart live on Instagram (18085151624711724, after the usual 3-min "still processing" retry). Its YouTube upload was THROTTLED by Zapier twice ("This action has been throttled without retry"), recorded as fail #1; Facebook not tried (3-call budget). Morning run 8 Dec: retry YouTube first, then Facebook for random-bedtime-heart, then publish brain-energy if budget allows (max 3 publish calls).
-- If YouTube is throttled again on 8 Dec, tell the owner: likely a Zapier Free rate/flood limit on YouTube uploads, possibly from another tool sharing the Zapier account.
-- Gmail connector sign-in still EXPIRED: email notices are queued in `publish_state.py notices` and send once the owner reconnects Gmail on claude.ai (Settings, Connectors).
-- Queued 2026-12-08-a-brain-energy (shock-stat hook, experiment hook-style-1, brain-mind); render started 6:54 PM.
-- An outside Reel (17968776780237375, 3:52 PM IST 7 Dec) appeared on Instagram, not from this pipeline. Zapier/Instagram may be shared with another tool.
+- 8 Dec morning run: random-bedtime-heart now done on all 3 (YouTube r8SoIiwt6sw after a 60 s Zapier timeout, verified on the uploads list; Facebook 1187852443708159). brain-energy live on YouTube (MQsu_hIA4m0). Evening run 8 Dec: brain-energy Instagram then Facebook, then walk-break-sugar YouTube if rendered and budget allows (max 3 publish calls).
+- On a YouTube upload timeout, check playlistItems (uploads playlist UUcalQfueS_fEg7jTnK4-F_g, maxResults 4) before retrying: the 8 Dec timeout had actually succeeded.
+- Outside uploads (not this pipeline) on YouTube: true-crime Shorts TaXZVtwNrB4, aWTqgvAuMIs and a deleted rvvLx2jXQNk (7-8 Dec); Instagram Reels 18094531076260637, 18027732755717767 and 17968776780237375. Another tool shares the accounts/Zapier; owner told 8 Dec. Exclude these from stats.
+- Gmail connector sign-in still EXPIRED: 8 email notices queued in `publish_state.py notices`; they send once the owner reconnects Gmail on claude.ai (Settings, Connectors).
+- Queued 2026-12-08-b-walk-break-sugar (shock-stat hook, experiment hook-style-1, body-habit); render started 7:52 AM.
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05.
