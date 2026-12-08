@@ -39,3 +39,4 @@
 2026-12-08 07:51 IST | morning | youtube brain-energy | OK MQsu_hIA4m0 (IG+FB left for evening, 3-call budget used)
 2026-12-08 07:52 IST | morning | queued 2026-12-08-b-walk-break-sugar | check_spec OK
 2026-12-08 07:53 IST | morning | report + memory | written; 6 Zapier calls (45/100 month)
+2026-12-08 18:55 IST | evening | publish brain-energy instagram | ok 18455002588121040 (after 1 processing retry)
