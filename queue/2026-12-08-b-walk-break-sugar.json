@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-08-b-walk-break-sugar",
+  "topic": "5-minute walks every 30 min of sitting cut post-meal blood sugar spikes 58% and lowered blood pressure 4-5 mmHg (Columbia, Diaz et al., Med Sci Sports Exerc 2023)",
+  "title": "What Happens When You Sit All Day?",
+  "hooks": [
+    {"text": "A 5-minute walk cut blood sugar spikes by 58 percent.", "style": "shock-stat"},
+    {"text": "What happens to your blood when you sit all day?", "style": "question"},
+    {"text": "Stand up every 30 minutes. Here's why.", "style": "you-challenge"}
+  ],
+  "hook_style": "shock-stat",
+  "category": "body-habit",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "A 5-minute walk cut blood sugar spikes by 58 percent.", "mood": "shock", "prop": "🚶", "pill": "-58%", "pill_color": "red", "highlight": ["5-MINUTE", "58"]},
+    {"text": "Scientists made adults sit at desks for eight hours.", "mood": "sleepy", "prop": "🪑", "pill": "8 HOURS", "highlight": ["EIGHT", "HOURS"]},
+    {"text": "Sitting nonstop sent blood sugar soaring after big meals.", "scene": "dark", "mood": "worried", "prop": "🍔", "highlight": ["NONSTOP", "SOARING"]},
+    {"text": "Then they added a 5-minute walk every half hour.", "mood": "happy", "prop": "⏰", "pill": "EVERY 30 MIN", "highlight": ["5-MINUTE", "HALF"]},
+    {"text": "Twist: it also lowered blood pressure by about 4 points.", "mood": "shock", "prop": "❤️", "pill": "TWIST", "highlight": ["TWIST:", "PRESSURE"]},
+    {"text": "So stand up now: 5 minutes can cut spikes 58 percent.", "mood": "happy", "prop": "🚶", "highlight": ["NOW", "58"]}
+  ],
+  "caption": "Walking just 5 minutes every half hour of sitting cut blood sugar spikes after a big meal by 58% in a Columbia study. 🚶‍♂️⏰\nHow long have you been sitting today? 👇",
+  "youtube_description": "In a Columbia University study, adults sat for 8 hours in a lab while researchers tested different 'movement snacks'. Walking for 5 minutes every 30 minutes reduced blood sugar spikes after large meals by 58% and lowered blood pressure by about 4-5 mmHg compared with sitting all day. It was a small study (11 adults), but it shows short, frequent walk breaks can offset some of the harms of long sitting.\nSource: Diaz et al., Medicine & Science in Sports & Exercise, 2023 (Columbia University Irving Medical Center).",
+  "hashtags": ["#shorts", "#health", "#deskjob", "#walking", "#humanbody", "#science", "#didyouknow", "#bloodsugar"],
+  "sources": [
+    "https://www.cuimc.columbia.edu/node/25711",
+    "https://sciencedaily.com/releases/2023/01/230112134726.htm"
+  ]
+}
