@@ -15,3 +15,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-07 | QUEUED | WonderToon AI | Irregular bedtimes raise heart attack/stroke risk 26% (UK Biobank) [2026-12-07-b-random-bedtime-heart] | What Happens When You Sleep at Random Times?
 2026-12-08 | QUEUED | WonderToon AI | Brain is 2% of body weight but burns 20% of energy; thinking adds <5% (PNAS 2002) [2026-12-08-a-brain-energy] | Why Does Your Brain Burn So Much Energy?
 2026-12-08 | QUEUED | WonderToon AI | 5-min walk breaks cut blood sugar spikes 58% (Columbia 2023) | What Happens When You Sit All Day?
+2026-12-09 | QUEUED | WonderToon AI | Doorway effect: doorways make you forget (Notre Dame, QJEP 2011) [2026-12-09-a-doorway-forget] | Why Do You Forget Why You Walked In?

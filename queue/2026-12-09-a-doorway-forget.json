@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-09-a-doorway-forget",
+  "topic": "Doorway effect: walking through a doorway makes you forget more than walking the same distance in one room; the brain treats doorways as event boundaries (Radvansky et al., Quarterly Journal of Experimental Psychology, 2011)",
+  "title": "Why Do You Forget Why You Walked In?",
+  "hooks": [
+    {"text": "Why do you forget why you walked in?", "style": "question"},
+    {"text": "A doorway can wipe your memory. Seriously.", "style": "bold-claim"},
+    {"text": "It's not your age. It's the door.", "style": "myth-bust"}
+  ],
+  "hook_style": "question",
+  "category": "brain-mind",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Why do you forget why you walked in?", "mood": "worried", "prop": "🚪", "highlight": ["FORGET", "WALKED"]},
+    {"text": "Blame the doorway. Scientists call it the doorway effect.", "mood": "shock", "prop": "🧠", "pill": "DOORWAY EFFECT", "highlight": ["DOORWAY", "EFFECT"]},
+    {"text": "People who walked through a door forgot more than people who walked the same distance.", "scene": "dark", "mood": "sleepy", "prop": "📦", "highlight": ["DOOR", "MORE"]},
+    {"text": "Your brain files memories into scenes, and a doorway starts a new one.", "mood": "neutral", "prop": "🗂️", "pill": "NEW SCENE", "highlight": ["SCENES", "NEW"]},
+    {"text": "Twist: it even happened with doors in a video game.", "mood": "shock", "prop": "🎮", "pill": "TWIST", "highlight": ["TWIST:", "GAME"]},
+    {"text": "So walk back through the door, and the memory often returns.", "mood": "happy", "prop": "🚪", "highlight": ["BACK", "RETURNS"]}
+  ],
+  "caption": "Walking through a doorway makes your brain start a new 'scene', so the reason you came in gets filed away. 🚪🧠\nWhat did you last forget walking into a room? 👇",
+  "youtube_description": "Forgot why you walked into a room? Psychologists at the University of Notre Dame found that passing through a doorway makes people forget more than walking the same distance within one room, both in real rooms and in a virtual-reality game. The idea: the brain stores experiences as separate episodes, and a doorway acts as an 'event boundary' that starts a new one, making the previous plan harder to retrieve. Later studies found the effect is real but depends on conditions. Going back to the original room can help you remember.\nSource: Radvansky, Krawietz & Tamplin, Quarterly Journal of Experimental Psychology, 2011.",
+  "hashtags": ["#shorts", "#brain", "#memory", "#psychology", "#doorwayeffect", "#science", "#didyouknow", "#mindblown"],
+  "sources": [
+    "https://provost.nd.edu/news/walking-through-doorways-causes-forgetting-new-research-shows",
+    "https://www.scientificamerican.com/article/why-walking-through-doorway-makes-you-forget/"
+  ]
+}
