@@ -45,3 +45,4 @@
 2026-12-08 19:02 IST | evening | queued 2026-12-09-a-doorway-forget (question hook, brain-mind, hook-style-1) | check_spec OK
 2026-12-08 19:05 IST | evening | report + memory updated | ok
 2026-12-08 23:41 IST | summary | daily summary email | NOT sent: Gmail connector sign-in expired; will retry next summary run
+2026-12-09 07:52 IST | morning | publish walk-break-sugar instagram | ok 18121294258807825 (after still-processing wait + 1 retry)
