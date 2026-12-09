@@ -51,3 +51,4 @@
 2026-12-09 08:00 IST | morning | report + memory updated; emails not sent (Gmail expired) | ok
 2026-12-09 18:48 IST | evening | publish doorway-forget youtube | ok aKZNCAh00Hs
 2026-12-09 18:53 IST | evening | publish doorway-forget instagram | ok 17983048961914549 (after still-processing wait + 1 retry)
+2026-12-09 18:54 IST | evening | publish doorway-forget facebook | ok 2323158104894234
