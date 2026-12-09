@@ -52,3 +52,4 @@
 2026-12-09 18:48 IST | evening | publish doorway-forget youtube | ok aKZNCAh00Hs
 2026-12-09 18:53 IST | evening | publish doorway-forget instagram | ok 17983048961914549 (after still-processing wait + 1 retry)
 2026-12-09 18:54 IST | evening | publish doorway-forget facebook | ok 2323158104894234
+2026-12-09 19:00 IST | evening | queued 2026-12-10-a-blink-blackout (shock-stat hook, brain-mind, hook-style-1) | check_spec OK
