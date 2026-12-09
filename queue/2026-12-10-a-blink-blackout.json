@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-10-a-blink-blackout",
+  "topic": "Blinking: 15-20 blinks a minute keep your eyes shut about 10% of waking time, yet the brain hides each blink (visual suppression, Volkmann et al., Science 1980) and briefly shifts to a resting network during blinks (Nakano et al., PNAS 2013)",
+  "title": "Why Don't You Notice Blinking?",
+  "hooks": [
+    {"text": "Your eyes are shut ten percent of your day.", "style": "shock-stat"},
+    {"text": "Why don't you ever see yourself blink?", "style": "question"},
+    {"text": "Your brain deletes thousands of blackouts every day.", "style": "bold-claim"}
+  ],
+  "hook_style": "shock-stat",
+  "category": "brain-mind",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Your eyes are shut ten percent of your day.", "mood": "shock", "prop": "👁️", "pill": "10%", "pill_color": "red", "highlight": ["TEN", "PERCENT"]},
+    {"text": "You blink fifteen to twenty times every minute.", "mood": "neutral", "prop": "😑", "pill": "20/MIN", "highlight": ["FIFTEEN", "TWENTY"]},
+    {"text": "So why doesn't the world keep going black?", "scene": "dark", "mood": "worried", "prop": "🌑", "highlight": ["BLACK?"]},
+    {"text": "Your brain switches off vision for each blink and fills in the gap.", "scene": "dark", "mood": "shock", "prop": "🧠", "pill": "EDITED OUT", "highlight": ["SWITCHES", "GAP."]},
+    {"text": "Brain scans show blinks even give attention a tiny rest.", "mood": "sleepy", "prop": "💤", "pill": "MINI BREAK", "highlight": ["REST."]},
+    {"text": "So yes, your eyes are shut ten percent of your day.", "mood": "happy", "prop": "😉", "highlight": ["TEN", "PERCENT"]}
+  ],
+  "caption": "You blink 15-20 times a minute, so your eyes are closed about 10% of the time you're awake. Your brain edits every blink out. 👁️🧠\nDid you just notice yourself blinking? 👇",
+  "youtube_description": "People blink about 15 to 20 times a minute, which adds up to the eyes being closed for roughly 10% of waking time. We don't notice because the brain suppresses vision during each blink and stitches the scene together. A Japanese brain-imaging study found that activity briefly shifts toward the brain's resting ('default mode') network during spontaneous blinks, suggesting blinks may give attention a short break.\nSources: Volkmann, Riggs & Moore, Science, 1980; Nakano et al., PNAS, 2013.",
+  "hashtags": ["#shorts", "#brain", "#eyes", "#blinking", "#psychology", "#science", "#didyouknow", "#mindblown"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/7355268/", "https://www.pnas.org/doi/10.1073/pnas.1214804110", "https://www.smithsonianmag.com/science-nature/why-do-we-blink-so-frequently-172334883/"]
+}

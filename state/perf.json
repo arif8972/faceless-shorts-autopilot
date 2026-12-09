@@ -49,6 +49,12 @@
      1530,
      15,
      1
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -126,6 +132,12 @@
      1459,
      14,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1458,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -201,6 +213,12 @@
     [
      "2026-12-09T02:22:23Z",
      1386,
+     6,
+     0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1384,
      6,
      0
     ]
@@ -287,6 +305,12 @@
      1227,
      9,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1226,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -359,6 +383,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -367,6 +397,12 @@
      "likes": 7,
      "comments": 0,
      "age_h": 29.6
+    },
+    "72h": {
+     "views": 938,
+     "likes": 7,
+     "comments": 0,
+     "age_h": 77.6
     }
    },
    "vid": "2026-12-06-c-goosebumps",
@@ -416,6 +452,12 @@
     [
      "2026-12-09T02:22:23Z",
      1034,
+     14,
+     0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1035,
      14,
      0
     ]
@@ -477,6 +519,12 @@
      787,
      6,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     789,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -523,6 +571,12 @@
      "2026-12-09T02:22:23Z",
      925,
      8,
+     0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1061,
+     10,
      0
     ]
    ],
@@ -571,6 +625,12 @@
      944,
      5,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     1028,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -612,9 +672,22 @@
      914,
      5,
      0
+    ],
+    [
+     "2026-12-09T13:22:41Z",
+     918,
+     5,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 918,
+     "likes": 5,
+     "comments": 0,
+     "age_h": 24.0
+    }
+   },
    "vid": "2026-12-08-b-walk-break-sugar",
    "published_at": "2026-12-08T13:22:29Z",
    "features": {
@@ -632,6 +705,34 @@
     "publish_hour_ist": 18
    },
    "title": "What Happens When You Sit All Day?"
+  },
+  "aKZNCAh00Hs": {
+   "snaps": [
+    [
+     "2026-12-09T13:22:41Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-09-a-doorway-forget",
+   "published_at": "2026-12-09T13:18:23Z",
+   "features": {
+    "topic": "Doorway effect: walking through a doorway makes you forget more than walking the same distance in one room; the brain treats doorways as event boundaries (Radvansky et al., Quarterly Journal of Experimental Psychology, 2011)",
+    "category": "brain-mind",
+    "hook_style": "question",
+    "hook": "Why do you forget why you walked in?",
+    "structure": "hook-facts-loop",
+    "words": 66,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 1,
+    "pills": 3,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 18
+   },
+   "title": "Why Do You Forget Why You Walked In?"
   }
  },
  "audience": {},

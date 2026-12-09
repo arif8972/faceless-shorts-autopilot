@@ -17,3 +17,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-08 | QUEUED | WonderToon AI | 5-min walk breaks cut blood sugar spikes 58% (Columbia 2023) | What Happens When You Sit All Day?
 2026-12-09 | QUEUED | WonderToon AI | Doorway effect: doorways make you forget (Notre Dame, QJEP 2011) [2026-12-09-a-doorway-forget] | Why Do You Forget Why You Walked In?
 2026-12-09 | QUEUED | WonderToon AI | Winter heart attacks: cold squeezes vessels, 53% more heart attacks in winter (JACC 1998) [2026-12-09-b-winter-heart] | Why Does Your Heart Hate Winter?
+2026-12-10 | QUEUED | WonderToon AI | Blinking: eyes shut ~10% of waking time, brain edits blinks out (Science 1980, PNAS 2013) [2026-12-10-a-blink-blackout] | Why Don't You Notice Blinking?
