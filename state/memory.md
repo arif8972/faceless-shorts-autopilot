@@ -46,10 +46,10 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 9 Dec morning run: walk-break-sugar now on all 3 (IG 18121294258807825, FB 4365449980377033). Next evening run 9 Dec: 2026-12-09-a-doorway-forget (rendered) YouTube, Instagram, Facebook.
-- Queued 2026-12-09-b-winter-heart (question hook, experiment hook-style-1, health-environment); render started 7:53 AM 9 Dec. The queue is one slot behind (3-publish-call limit used by the IG retry).
+- 9 Dec evening run: doorway-forget now on all 3 (YT aKZNCAh00Hs, IG 17983048961914549, FB 2323158104894234). Next run 10 Dec morning: 2026-12-09-b-winter-heart (rendered, release ready) YouTube, Instagram, Facebook.
+- Queued 2026-12-10-a-blink-blackout (shock-stat hook, experiment hook-style-1, brain-mind); render started 6:53 PM 9 Dec. Queue still one slot behind.
 - On a YouTube upload timeout, check playlistItems (uploads playlist UUcalQfueS_fEg7jTnK4-F_g, maxResults 4) before retrying.
 - Zapier raw GET action key is `_zap_raw_request` (tool_name *_make_api_get_request), not make_api_get_request.
 - Outside uploads (not this pipeline) on YouTube: true-crime Shorts TaXZVtwNrB4, aWTqgvAuMIs and a deleted rvvLx2jXQNk (7-8 Dec); Instagram Reels 18094531076260637, 18027732755717767, 17968776780237375, 18133134400857655 (8 Dec 7:36 PM), 18080777093749354 and 17930416770442774 (9 Dec 6:32 AM). Exclude these from stats. Zapier also showed a YouTube GET ~6:59 AM 9 Dec not from this pipeline; owner told.
-- Gmail connector sign-in still EXPIRED: 13 email notices queued in `publish_state.py notices`; they send once the owner reconnects Gmail.
+- Gmail connector sign-in still EXPIRED: 16 email notices queued in `publish_state.py notices`; they send once the owner reconnects Gmail.
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05; who is posting the outside Reels.
