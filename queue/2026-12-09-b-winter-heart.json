@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-09-b-winter-heart",
+  "topic": "Winter heart attacks: cold narrows blood vessels and raises blood pressure; 53% more heart attacks in winter than summer (Spencer et al., JACC 1998, NRMI-2); cardiac deaths peak on Dec 25, Dec 26 and Jan 1 (Phillips et al., Circulation 2004)",
+  "title": "Why Does Your Heart Hate Winter?",
+  "hooks": [
+    {"text": "Why does your heart hate winter?", "style": "question"},
+    {"text": "53% more heart attacks happen in winter.", "style": "shock-stat"},
+    {"text": "Winter quietly makes your heart work harder.", "style": "bold-claim"}
+  ],
+  "hook_style": "question",
+  "category": "health-environment",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Why does your heart hate winter?", "mood": "worried", "prop": "❄️", "pill": "WINTER", "pill_color": "red", "highlight": ["HEART", "WINTER?"]},
+    {"text": "Cold air makes your blood vessels squeeze tight to save heat.", "mood": "shock", "prop": "🥶", "pill": "SQUEEZE", "highlight": ["SQUEEZE", "TIGHT"]},
+    {"text": "So your blood pressure climbs and your heart pumps harder.", "mood": "worried", "prop": "💓", "pill": "PRESSURE UP", "highlight": ["PRESSURE", "HARDER."]},
+    {"text": "A US registry found fifty-three percent more heart attacks in winter than summer.", "scene": "dark", "mood": "shock", "prop": "⚠️", "pill": "+53%", "pill_color": "red", "highlight": ["FIFTY-THREE", "WINTER"]},
+    {"text": "And the deadliest days for hearts? Christmas and New Year's.", "scene": "dark", "mood": "shock", "prop": "🎄", "pill": "DEC 25", "highlight": ["CHRISTMAS", "NEW"]},
+    {"text": "So bundle up this winter. Your heart will thank you.", "mood": "happy", "prop": "🧣", "highlight": ["HEART"]}
+  ],
+  "caption": "Cold squeezes your blood vessels, so your heart works harder. A big US registry logged 53% more heart attacks in winter than in summer. ❄️💓\nDo you bundle up or tough out the cold? 👇",
+  "youtube_description": "In cold weather your blood vessels narrow to keep heat in, which raises blood pressure and makes the heart work harder. In the US National Registry of Myocardial Infarction (over 250,000 cases), about 53% more heart attacks were reported in winter than in summer. A separate study of US death records found cardiac deaths peak on December 25, December 26 and January 1. Dress warmly, keep up medicines and don't ignore chest pain over the holidays.\nSources: Spencer et al., Journal of the American College of Cardiology, 1998; Phillips et al., Circulation, 2004.",
+  "hashtags": ["#shorts", "#heart", "#winter", "#health", "#humanbody", "#science", "#didyouknow", "#coldwave"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/9581712/", "https://www.ahajournals.org/doi/10.1161/01.CIR.0000151424.02045.F7"]
+}
