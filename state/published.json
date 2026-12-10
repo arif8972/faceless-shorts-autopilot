@@ -95,7 +95,8 @@
       "notified": {
         "youtube:fail:2026-12-06T13:19:14Z": "2026-12-06T13:19:27Z",
         "instagram:ok": "2026-12-06T13:23:36Z",
-        "facebook:ok": "2026-12-06T13:23:50Z"
+        "facebook:ok": "2026-12-06T13:23:50Z",
+        "youtube:ok": "2026-12-10T13:25:09Z"
       },
       "errors": [
         {
@@ -123,7 +124,11 @@
           "at": "2026-12-07T13:18:56Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:25:09Z",
+        "instagram:ok": "2026-12-10T13:25:09Z",
+        "facebook:ok": "2026-12-10T13:25:09Z"
+      },
       "errors": []
     },
     "2026-12-07-b-random-bedtime-heart": {
@@ -144,7 +149,11 @@
           "at": "2026-12-08T02:21:01Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:25:09Z",
+        "instagram:ok": "2026-12-10T13:25:09Z",
+        "facebook:ok": "2026-12-10T13:25:09Z"
+      },
       "errors": [
         {
           "platform": "youtube",
@@ -258,7 +267,9 @@
           "at": "2026-12-10T13:22:13Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:23:43Z"
+      },
       "errors": []
     }
   },
