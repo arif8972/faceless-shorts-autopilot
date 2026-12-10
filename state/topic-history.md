@@ -19,3 +19,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-09 | QUEUED | WonderToon AI | Winter heart attacks: cold squeezes vessels, 53% more heart attacks in winter (JACC 1998) [2026-12-09-b-winter-heart] | Why Does Your Heart Hate Winter?
 2026-12-10 | QUEUED | WonderToon AI | Blinking: eyes shut ~10% of waking time, brain edits blinks out (Science 1980, PNAS 2013) [2026-12-10-a-blink-blackout] | Why Don't You Notice Blinking?
 2026-12-10 | QUEUED | WonderToon AI | Cold air kills ~42% of nose's antiviral decoy vesicles (JACI 2022) [2026-12-10-b-cold-nose-shield] | Does Cold Air Really Give You a Cold?
+2026-12-10 | QUEUED | WonderToon AI | Sugar doesn't make kids hyper; parents' expectations do (JAMA 1995 meta-analysis; Hoover & Milich 1994) [2026-12-11-a-sugar-hyper-myth] | Does Sugar Really Make Kids Hyper?

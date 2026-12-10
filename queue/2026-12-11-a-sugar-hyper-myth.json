@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-11-a-sugar-hyper-myth",
+  "topic": "Sugar doesn't make kids hyper: a meta-analysis of 23 double-blind studies from 16 reports found no effect on behaviour or thinking (Wolraich et al., JAMA 1995); mothers told their sons had sugar (actually a placebo) rated them as more hyperactive (Hoover & Milich, J Abnorm Child Psychol 1994)",
+  "title": "Does Sugar Really Make Kids Hyper?",
+  "hooks": [
+    {"text": "Does sugar really make kids hyper?", "style": "question"},
+    {"text": "23 studies found sugar doesn't make kids hyper.", "style": "shock-stat"},
+    {"text": "The sugar rush is a myth.", "style": "myth-bust"}
+  ],
+  "hook_style": "question",
+  "category": "body-myth",
+  "structure": "hook-facts-loop",
+  "experiment": "pace-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Does sugar really make kids hyper?", "mood": "worried", "prop": "🍭", "highlight": ["SUGAR", "HYPER?"]},
+    {"text": "A big review pooled 23 double-blind sugar studies.", "mood": "neutral", "prop": "🔬", "pill": "23 STUDIES", "highlight": ["23", "DOUBLE-BLIND"]},
+    {"text": "Sugar made no difference to kids' behaviour.", "mood": "shock", "prop": "🧒", "pill": "NO EFFECT", "pill_color": "red", "highlight": ["NO", "DIFFERENCE"]},
+    {"text": "Then moms were told their sons had sugar, but it was a placebo.", "scene": "dark", "mood": "shock", "prop": "🥤", "pill": "PLACEBO", "highlight": ["PLACEBO."]},
+    {"text": "Those moms rated their kids as way more hyper.", "scene": "dark", "mood": "worried", "prop": "👩", "highlight": ["MORE", "HYPER."]},
+    {"text": "So the sugar rush may be in our heads, not the kids'.", "mood": "happy", "prop": "🍬", "highlight": ["SUGAR", "HEADS"]}
+  ],
+  "caption": "23 double-blind studies found sugar doesn't make kids hyper. But tell parents their kid had sugar, and they see a sugar rush anyway. 🍭🧠\nDid you believe in the sugar rush? 👇",
+  "youtube_description": "The 'sugar rush' is one of the most popular parenting beliefs, but controlled science doesn't back it up. A 1995 meta-analysis in JAMA pooled 23 double-blind studies (from 16 reports) in which neither the children nor the observers knew who got sugar, and found that sugar did not affect children's behaviour or thinking. In another study, mothers were told their sons had been given a big dose of sugar when the drink was actually sugar-free; those mothers rated their boys as significantly more hyperactive. Expectations shape what we see. (Sugar still matters for teeth and overall health.)\nSources: Wolraich, Wilson & White, JAMA, 1995; Hoover & Milich, Journal of Abnormal Child Psychology, 1994.",
+  "hashtags": ["#shorts", "#sugar", "#parenting", "#mythbusting", "#psychology", "#science", "#didyouknow", "#christmas"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/7474248/", "https://pubmed.ncbi.nlm.nih.gov/7963081/"]
+}

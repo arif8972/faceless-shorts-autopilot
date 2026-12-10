@@ -1,37 +1,28 @@
 {
  "active": {
-  "name": "hook-style-1",
-  "variable": "hook_style",
+  "name": "pace-1",
+  "variable": "length_scale",
   "arms": [
-   "question",
-   "shock-stat"
+   "0.95",
+   "0.88"
   ],
-  "why": "all 4 videos so far open with a question; test a number-first hook",
-  "started": "2026-12-05T23:23:46Z",
+  "why": "faster narration may lift % viewed and replays",
+  "started": "2026-12-10T13:28:22Z",
   "assigned": 0,
   "stats": {
-   "question": {
-    "n": 2,
-    "views": 988.5,
+   "0.95": {
+    "n": 0,
+    "views": null,
     "ret": null
    },
-   "shock-stat": {
-    "n": 4,
-    "views": 921.5,
+   "0.88": {
+    "n": 0,
+    "views": null,
     "ret": null
    }
   }
  },
  "queue": [
-  {
-   "name": "pace-1",
-   "variable": "length_scale",
-   "arms": [
-    "0.95",
-    "0.88"
-   ],
-   "why": "faster narration may lift % viewed and replays"
-  },
   {
    "name": "ending-1",
    "variable": "structure",
@@ -42,6 +33,32 @@
    "why": "loop-back ending vs ending on a question to the viewer"
   }
  ],
- "done": [],
+ "done": [
+  {
+   "name": "hook-style-1",
+   "variable": "hook_style",
+   "arms": [
+    "question",
+    "shock-stat"
+   ],
+   "why": "all 4 videos so far open with a question; test a number-first hook",
+   "started": "2026-12-05T23:23:46Z",
+   "assigned": 0,
+   "stats": {
+    "question": {
+     "n": 3,
+     "views": 980,
+     "ret": null
+    },
+    "shock-stat": {
+     "n": 4,
+     "views": 921.5,
+     "ret": null
+    }
+   },
+   "result": "no-difference",
+   "ended": "2026-12-10T13:28:22Z"
+  }
+ ],
  "defaults": {}
 }
