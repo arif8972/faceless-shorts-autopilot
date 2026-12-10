@@ -239,6 +239,17 @@
       },
       "notified": {},
       "errors": []
+    },
+    "2026-12-10-a-blink-blackout": {
+      "done": {
+        "youtube": {
+          "post_id": "ghgfvb5Vvmw",
+          "url": "https://www.youtube.com/shorts/ghgfvb5Vvmw",
+          "at": "2026-12-10T13:18:23Z"
+        }
+      },
+      "notified": {},
+      "errors": []
     }
   },
   "platforms": [
