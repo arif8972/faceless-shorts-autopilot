@@ -55,6 +55,12 @@
      1530,
      15,
      1
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -138,6 +144,12 @@
      1458,
      14,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1460,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -219,6 +231,12 @@
     [
      "2026-12-09T13:22:41Z",
      1384,
+     6,
+     0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1386,
      6,
      0
     ]
@@ -311,6 +329,12 @@
      1226,
      9,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1226,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -389,6 +413,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -460,6 +490,12 @@
      1035,
      14,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1039,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -468,6 +504,12 @@
      "likes": 13,
      "comments": 0,
      "age_h": 24.1
+    },
+    "72h": {
+     "views": 1039,
+     "likes": 14,
+     "comments": 0,
+     "age_h": 72.1
     }
    },
    "vid": "2026-12-06-b-head-heat-myth",
@@ -525,6 +567,12 @@
      789,
      6,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     789,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -533,6 +581,12 @@
      "likes": 5,
      "comments": 0,
      "age_h": 24.1
+    },
+    "72h": {
+     "views": 789,
+     "likes": 6,
+     "comments": 0,
+     "age_h": 72.1
     }
    },
    "vid": "2026-12-07-a-vitamin-c-cold",
@@ -576,6 +630,12 @@
     [
      "2026-12-09T13:22:41Z",
      1061,
+     10,
+     0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1066,
      10,
      0
     ]
@@ -631,6 +691,12 @@
      1028,
      6,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     1025,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -678,6 +744,12 @@
      918,
      5,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     916,
+     5,
+     0
     ]
    ],
    "checkpoints": {
@@ -713,6 +785,12 @@
      0,
      0,
      0
+    ],
+    [
+     "2026-12-10T02:22:43Z",
+     969,
+     14,
+     0
     ]
    ],
    "checkpoints": {},
@@ -733,6 +811,34 @@
     "publish_hour_ist": 18
    },
    "title": "Why Do You Forget Why You Walked In?"
+  },
+  "tqDhCq-kWKM": {
+   "snaps": [
+    [
+     "2026-12-10T02:22:43Z",
+     3,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-09-b-winter-heart",
+   "published_at": "2026-12-10T02:18:30Z",
+   "features": {
+    "topic": "Winter heart attacks: cold narrows blood vessels and raises blood pressure; 53% more heart attacks in winter than summer (Spencer et al., JACC 1998, NRMI-2); cardiac deaths peak on Dec 25, Dec 26 and Jan 1 (Phillips et al., Circulation 2004)",
+    "category": "health-environment",
+    "hook_style": "question",
+    "hook": "Why does your heart hate winter?",
+    "structure": "hook-facts-loop",
+    "words": 60,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 5,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "Why Does Your Heart Hate Winter?"
   }
  },
  "audience": {},
