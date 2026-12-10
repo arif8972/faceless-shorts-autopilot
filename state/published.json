@@ -234,7 +234,9 @@
         }
       },
       "notified": {
-        "youtube:ok": "2026-12-10T13:26:36Z"
+        "youtube:ok": "2026-12-10T13:26:36Z",
+        "instagram:ok": "2026-12-10T13:28:00Z",
+        "facebook:ok": "2026-12-10T13:28:00Z"
       },
       "errors": []
     },
@@ -256,7 +258,11 @@
           "at": "2026-12-10T02:22:03Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:28:00Z",
+        "instagram:ok": "2026-12-10T13:28:00Z",
+        "facebook:ok": "2026-12-10T13:28:00Z"
+      },
       "errors": []
     },
     "2026-12-10-a-blink-blackout": {
@@ -278,7 +284,9 @@
         }
       },
       "notified": {
-        "youtube:ok": "2026-12-10T13:23:43Z"
+        "youtube:ok": "2026-12-10T13:23:43Z",
+        "instagram:ok": "2026-12-10T13:28:00Z",
+        "facebook:ok": "2026-12-10T13:28:00Z"
       },
       "errors": []
     }
