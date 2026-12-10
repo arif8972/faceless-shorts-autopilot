@@ -61,3 +61,4 @@
 2026-12-10 07:53 IST | morning | queued 2026-12-10-b-cold-nose-shield (question hook, body-myth, hook-style-1) | check_spec OK
 2026-12-10 07:55 IST | morning | report + memory updated; emails not sent (Gmail expired) | ok
 2026-12-10 18:48 IST | evening | publish blink-blackout youtube | ok ghgfvb5Vvmw
+2026-12-10 18:53 IST | evening | publish blink-blackout instagram | ok 18121989166813556 (after still-processing wait + 1 retry)
