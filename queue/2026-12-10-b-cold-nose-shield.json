@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-10-b-cold-nose-shield",
+  "topic": "Cold air weakens the nose's antiviral defence: cells release billions of extracellular vesicles (decoy bubbles) that trap viruses, and a ~5 C drop in nasal temperature kills nearly 42% of them (Huang, Bleier et al., Journal of Allergy and Clinical Immunology, 2022)",
+  "title": "Does Cold Air Really Give You a Cold?",
+  "hooks": [
+    {"text": "Does cold air really make you catch a cold?", "style": "question"},
+    {"text": "Cold air kills half your nose's virus defenders.", "style": "shock-stat"},
+    {"text": "Grandma was right about cold air and colds.", "style": "myth-bust"}
+  ],
+  "hook_style": "question",
+  "category": "body-myth",
+  "structure": "hook-facts-loop",
+  "experiment": "hook-style-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Does cold air really make you catch a cold?", "mood": "worried", "prop": "🥶", "highlight": ["COLD", "AIR"]},
+    {"text": "Viruses cause colds, but cold air helps them get in.", "mood": "neutral", "prop": "🦠", "pill": "VIRUS", "pill_color": "red", "highlight": ["VIRUSES", "HELPS"]},
+    {"text": "Your nose fires billions of tiny decoy bubbles that trap viruses.", "mood": "happy", "prop": "🫧", "pill": "DECOYS", "highlight": ["DECOY", "BUBBLES"]},
+    {"text": "Breathe icy air and the inside of your nose cools about five degrees.", "scene": "dark", "mood": "shock", "prop": "❄️", "pill": "-5°C", "highlight": ["FIVE", "DEGREES."]},
+    {"text": "That kills nearly half of your virus-catching bubbles.", "scene": "dark", "mood": "shock", "prop": "👃", "pill": "42% GONE", "pill_color": "red", "highlight": ["HALF"]},
+    {"text": "So yes, cold air really can help you catch a cold.", "mood": "happy", "prop": "🧣", "highlight": ["COLD", "AIR"]}
+  ],
+  "caption": "Your nose fires billions of decoy bubbles that trap cold viruses. Cool it by about 5°C and nearly 42% of them die. 🥶👃\nScarf over your nose this winter, or no? 👇",
+  "youtube_description": "Colds are caused by viruses, not by cold weather itself, but cold air does weaken one of your nose's defences. When a virus is detected, cells lining the nose release billions of tiny sacs called extracellular vesicles that act as decoys and bind viruses before they can infect cells. In lab and volunteer tests, cooling the inside of the nose by about 5°C (9°F), which happens when you breathe cold air, cut this response sharply and killed nearly 42% of the vesicles. That may be one reason colds and flu rise in winter. Cover your nose in cold wind and wash your hands.\nSource: Huang, Bleier et al., Journal of Allergy and Clinical Immunology, 2022.",
+  "hashtags": ["#shorts", "#cold", "#winter", "#immunesystem", "#health", "#science", "#didyouknow", "#mythbusting"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/36494212/", "https://www.aaaai.org/tools-for-the-public/latest-research-summaries/the-journal-of-allergy-and-clinical-immunology/2022/cold", "https://abc7ny.com/cold-flu-covid-19-winter/12544468/"]
+}
