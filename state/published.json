@@ -183,7 +183,11 @@
           "at": "2026-12-08T13:21:51Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:26:36Z",
+        "instagram:ok": "2026-12-10T13:26:36Z",
+        "facebook:ok": "2026-12-10T13:26:36Z"
+      },
       "errors": []
     },
     "2026-12-08-b-walk-break-sugar": {
@@ -204,7 +208,11 @@
           "at": "2026-12-09T02:21:44Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:26:36Z",
+        "instagram:ok": "2026-12-10T13:26:36Z",
+        "facebook:ok": "2026-12-10T13:26:36Z"
+      },
       "errors": []
     },
     "2026-12-09-a-doorway-forget": {
@@ -225,7 +233,9 @@
           "at": "2026-12-09T13:22:03Z"
         }
       },
-      "notified": {},
+      "notified": {
+        "youtube:ok": "2026-12-10T13:26:36Z"
+      },
       "errors": []
     },
     "2026-12-09-b-winter-heart": {
