@@ -46,10 +46,11 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 10 Dec morning run: winter-heart now on all 3 (YT tqDhCq-kWKM, IG 18507509671103938 after the usual still-processing wait + 1 retry, FB 3020481021663558). Next run 10 Dec evening: 2026-12-10-a-blink-blackout (rendered, release ready) YouTube, Instagram, Facebook.
-- Queued 2026-12-10-b-cold-nose-shield (question hook, experiment hook-style-1, body-myth); render started 7:53 AM 10 Dec. Queue still one slot behind.
+- 10 Dec evening run: blink-blackout on all 3 (YT ghgfvb5Vvmw, IG 18121989166813556 after still-processing wait + 1 retry, FB 1695641295399098). Next run 11 Dec morning: 2026-12-10-b-cold-nose-shield (rendered, release ready) YouTube, Instagram, Facebook.
+- Queued 2026-12-11-a-sugar-hyper-myth (question hook, body-myth, experiment pace-1 0.95); render started 6:59 PM 10 Dec. Queue still one slot behind (file dates lag publish dates by one slot).
 - On a YouTube upload timeout, check playlistItems (uploads playlist UUcalQfueS_fEg7jTnK4-F_g, maxResults 4) before retrying.
 - Zapier raw GET action key is `_zap_raw_request` (tool_name *_make_api_get_request), not make_api_get_request.
-- Outside uploads (not this pipeline) on YouTube: true-crime Shorts TaXZVtwNrB4, aWTqgvAuMIs and a deleted rvvLx2jXQNk (7-8 Dec); Instagram Reels 18094531076260637, 18027732755717767, 17968776780237375, 18133134400857655 (8 Dec 7:36 PM), 18080777093749354 and 17930416770442774 (9 Dec 6:32 AM), 17973331332248091 (10 Dec 12:51 AM). Exclude these from stats. Zapier also showed a YouTube GET ~6:59 AM 9 Dec not from this pipeline; owner told.
-- Gmail connector sign-in still EXPIRED: 19 email notices queued in `publish_state.py notices`; they send once the owner reconnects Gmail.
+- Outside uploads (not this pipeline) on YouTube: true-crime Shorts TaXZVtwNrB4, aWTqgvAuMIs and a deleted rvvLx2jXQNk (7-8 Dec); Instagram Reels 18094531076260637, 18027732755717767, 17968776780237375, 18133134400857655 (8 Dec 7:36 PM), 18080777093749354 and 17930416770442774 (9 Dec 6:32 AM), 17973331332248091 (10 Dec 12:51 AM). Exclude these from stats.
+- Gmail connector works again (10 Dec 7 PM): all 22 backlog notices sent; queue empty.
+- Verify PubMed IDs with the PubMed connector before putting them in a spec (guessed IDs were wrong on 10 Dec).
 - Owner decisions: channel rebrand; the 2-per-day plan after 2027-01-05; who is posting the outside Reels.
