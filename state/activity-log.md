@@ -56,3 +56,4 @@
 2026-12-09 19:02 IST | evening | report + memory updated; emails not sent (Gmail expired) | ok
 2026-12-09 23:41 IST | summary | daily summary email | not sent (Gmail connector sign-in expired)
 2026-12-10 07:49 IST | morning | publish winter-heart youtube | ok tqDhCq-kWKM
+2026-12-10 07:54 IST | morning | publish winter-heart instagram | ok 18507509671103938 (after still-processing wait + 1 retry)
