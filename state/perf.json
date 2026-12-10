@@ -61,6 +61,12 @@
      1530,
      15,
      1
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -150,6 +156,12 @@
      1460,
      14,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1460,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -236,6 +248,12 @@
     ],
     [
      "2026-12-10T02:22:43Z",
+     1386,
+     6,
+     0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
      1386,
      6,
      0
@@ -335,6 +353,12 @@
      1226,
      9,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1226,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -419,6 +443,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -494,6 +524,12 @@
     [
      "2026-12-10T02:22:43Z",
      1039,
+     14,
+     0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1043,
      14,
      0
     ]
@@ -573,6 +609,12 @@
      789,
      6,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     793,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -638,6 +680,12 @@
      1066,
      10,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1068,
+     10,
+     0
     ]
    ],
    "checkpoints": {
@@ -697,6 +745,12 @@
      1025,
      6,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1028,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -750,6 +804,12 @@
      916,
      5,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     918,
+     5,
+     0
     ]
    ],
    "checkpoints": {
@@ -791,9 +851,22 @@
      969,
      14,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     980,
+     15,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 980,
+     "likes": 15,
+     "comments": 0,
+     "age_h": 24.2
+    }
+   },
    "vid": "2026-12-09-a-doorway-forget",
    "published_at": "2026-12-09T13:18:23Z",
    "features": {
@@ -819,6 +892,12 @@
      3,
      0,
      0
+    ],
+    [
+     "2026-12-10T13:28:20Z",
+     1008,
+     13,
+     0
     ]
    ],
    "checkpoints": {},
@@ -839,6 +918,34 @@
     "publish_hour_ist": 7
    },
    "title": "Why Does Your Heart Hate Winter?"
+  },
+  "ghgfvb5Vvmw": {
+   "snaps": [
+    [
+     "2026-12-10T13:28:20Z",
+     6,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-10-a-blink-blackout",
+   "published_at": "2026-12-10T13:18:33Z",
+   "features": {
+    "topic": "Blinking: 15-20 blinks a minute keep your eyes shut about 10% of waking time, yet the brain hides each blink (visual suppression, Volkmann et al., Science 1980) and briefly shifts to a resting network during blinks (Nakano et al., PNAS 2013)",
+    "category": "brain-mind",
+    "hook_style": "shock-stat",
+    "hook": "Your eyes are shut ten percent of your day.",
+    "structure": "hook-facts-loop",
+    "words": 59,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 4,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 18
+   },
+   "title": "Why Don't You Notice Blinking?"
   }
  },
  "audience": {},
