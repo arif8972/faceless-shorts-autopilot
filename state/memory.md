@@ -46,9 +46,10 @@ Times are IST (Asia/Kolkata).
 - `gh release download` is blocked (GraphQL), so use the REST assets API. Hugging Face downloads are blocked in the sandbox but fine in Actions.
 
 ## Pending
-- 11 Dec morning run: cold-nose-shield on all 3 (YT X40WkaiZ3sQ, IG 18140156755659320 after still-processing wait + 1 retry, FB 3028793117473263). Next run 11 Dec evening: 2026-12-11-a-sugar-hyper-myth (rendered, release ready) YouTube, Instagram, Facebook.
-- Queued 2026-12-11-b-winter-rem-sleep (question hook, brain-mind, experiment pace-1 0.95, PMID 36875666 verified); render started 7:53 AM 11 Dec. Queue still one slot behind.
-- Zapier usage.json at 80 for Dec after this run (~6 calls per run). Switch Instagram/Facebook to meta_fallback.sh at 95+.
+- 11 Dec evening run: sugar-hyper-myth on all 3 (YT hDQN-8yBDRA, IG 18140383993668923 after still-processing wait + 1 retry, FB 1861702004873737). Next run 12 Dec morning: 2026-12-11-b-winter-rem-sleep (rendered, release ready) YouTube, Instagram, Facebook.
+- Queued 2026-12-12-a-shiver-workout (question hook, body-habit, experiment pace-1 0.88, PMID 24506871 verified); render started 6:53 PM 11 Dec. Queue still one slot behind.
+- Zapier usage.json at 86 for Dec after this run (~6 calls per run). Switch Instagram/Facebook to meta_fallback.sh at 95+ (likely from the 12 Dec evening run).
+- Newest YouTube videos start slower (blink 552 at 24 h, cold-nose 250 at 11 h vs ~1,000 before). Watch it.
 - On a YouTube upload timeout, check playlistItems (uploads playlist UUcalQfueS_fEg7jTnK4-F_g, maxResults 4) before retrying.
 - Zapier raw GET action key is `_zap_raw_request` (tool_name *_make_api_get_request), not make_api_get_request.
 - Outside uploads (not this pipeline) on YouTube: true-crime Shorts TaXZVtwNrB4, aWTqgvAuMIs and a deleted rvvLx2jXQNk (7-8 Dec); Instagram Reels 18094531076260637, 18027732755717767, 17968776780237375, 18133134400857655 (8 Dec 7:36 PM), 18080777093749354 and 17930416770442774 (9 Dec 6:32 AM), 17973331332248091 (10 Dec 12:51 AM), 17918086239478067 and 18022069490746953 (10 Dec 7:31 and 8:08 PM). Exclude these from stats.
