@@ -314,6 +314,17 @@
         "facebook:ok": "2026-12-11T02:22:23Z"
       },
       "errors": []
+    },
+    "2026-12-11-a-sugar-hyper-myth": {
+      "done": {
+        "youtube": {
+          "post_id": "hDQN-8yBDRA",
+          "url": "https://www.youtube.com/shorts/hDQN-8yBDRA",
+          "at": "2026-12-11T13:18:15Z"
+        }
+      },
+      "notified": {},
+      "errors": []
     }
   },
   "platforms": [
