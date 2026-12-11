@@ -68,6 +68,7 @@
 2026-12-10 19:20 IST | evening | report + memory updated; emails sent | ok
 2026-12-10 23:41 IST | summary | daily summary email | sent
 2026-12-11 07:48 IST | morning | publish 2026-12-10-b-cold-nose-shield youtube | ok X40WkaiZ3sQ
-2026-12-11 07:53 IST | morning | publish 2026-12-10-b-cold-nose-shield instagram | ok 18140156755659320 (still-processing wait + 1 retry)
-2026-12-11 07:55 IST | morning | publish 2026-12-10-b-cold-nose-shield facebook | ok 3028793117473263
-2026-12-11 08:05 IST | morning | queued 2026-12-11-b-winter-rem-sleep (question hook, brain-mind, pace-1 0.95) | check_spec OK
+2026-12-11 07:51 IST | morning | publish 2026-12-10-b-cold-nose-shield instagram | ok 18140156755659320 (still-processing wait + 1 retry)
+2026-12-11 07:52 IST | morning | publish 2026-12-10-b-cold-nose-shield facebook | ok 3028793117473263
+2026-12-11 07:54 IST | morning | queued 2026-12-11-b-winter-rem-sleep (question hook, brain-mind, pace-1 0.95) | check_spec OK
+2026-12-11 07:58 IST | morning | report + memory updated; 3 notices sent; render in progress | ok
