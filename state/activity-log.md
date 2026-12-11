@@ -75,3 +75,4 @@
 2026-12-11 18:48 IST | evening | publish 2026-12-11-a-sugar-hyper-myth youtube | ok hDQN-8yBDRA
 2026-12-11 18:53 IST | evening | publish 2026-12-11-a-sugar-hyper-myth instagram | ok 18140383993668923 (after still-processing wait + 1 retry)
 2026-12-11 18:54 IST | evening | publish 2026-12-11-a-sugar-hyper-myth facebook | ok 1861702004873737
+2026-12-11 18:55 IST | evening | 3 email notices sent | ok
