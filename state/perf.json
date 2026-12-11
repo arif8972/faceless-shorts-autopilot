@@ -73,6 +73,12 @@
      1530,
      15,
      1
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -174,6 +180,12 @@
      1460,
      14,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1460,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -272,6 +284,12 @@
     ],
     [
      "2026-12-11T02:22:38Z",
+     1386,
+     6,
+     0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
      1386,
      6,
      0
@@ -383,6 +401,12 @@
      1226,
      9,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1226,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -479,6 +503,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -565,6 +595,12 @@
     ],
     [
      "2026-12-11T02:22:38Z",
+     1044,
+     14,
+     0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
      1044,
      14,
      0
@@ -657,6 +693,12 @@
      801,
      6,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     801,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -732,6 +774,12 @@
     [
      "2026-12-11T02:22:38Z",
      1074,
+     10,
+     0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1073,
      10,
      0
     ]
@@ -811,6 +859,12 @@
      1027,
      6,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1028,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -882,6 +936,12 @@
      1040,
      5,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1040,
+     5,
+     0
     ]
    ],
    "checkpoints": {
@@ -890,6 +950,12 @@
      "likes": 5,
      "comments": 0,
      "age_h": 24.0
+    },
+    "72h": {
+     "views": 1040,
+     "likes": 5,
+     "comments": 0,
+     "age_h": 72.0
     }
    },
    "vid": "2026-12-08-b-walk-break-sugar",
@@ -933,6 +999,12 @@
     [
      "2026-12-11T02:22:38Z",
      980,
+     15,
+     0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1000,
      15,
      0
     ]
@@ -982,6 +1054,12 @@
      1029,
      13,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     1029,
+     13,
+     0
     ]
    ],
    "checkpoints": {
@@ -1023,9 +1101,22 @@
      478,
      7,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     552,
+     7,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 552,
+     "likes": 7,
+     "comments": 0,
+     "age_h": 24.1
+    }
+   },
    "vid": "2026-12-10-a-blink-blackout",
    "published_at": "2026-12-10T13:18:33Z",
    "features": {
@@ -1051,6 +1142,12 @@
      0,
      0,
      0
+    ],
+    [
+     "2026-12-11T13:22:50Z",
+     250,
+     2,
+     0
     ]
    ],
    "checkpoints": {},
@@ -1071,6 +1168,34 @@
     "publish_hour_ist": 7
    },
    "title": "Does Cold Air Really Give You a Cold?"
+  },
+  "hDQN-8yBDRA": {
+   "snaps": [
+    [
+     "2026-12-11T13:22:50Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-11-a-sugar-hyper-myth",
+   "published_at": "2026-12-11T13:18:33Z",
+   "features": {
+    "topic": "Sugar doesn't make kids hyper: a meta-analysis of 23 double-blind studies from 16 reports found no effect on behaviour or thinking (Wolraich et al., JAMA 1995); mothers told their sons had sugar (actually a placebo) rated them as more hyperactive (Hoover & Milich, J Abnorm Child Psychol 1994)",
+    "category": "body-myth",
+    "hook_style": "question",
+    "hook": "Does sugar really make kids hyper?",
+    "structure": "hook-facts-loop",
+    "words": 55,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 3,
+    "experiment": "pace-1",
+    "publish_hour_ist": 18
+   },
+   "title": "Does Sugar Really Make Kids Hyper?"
   }
  },
  "audience": {},

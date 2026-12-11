@@ -21,3 +21,4 @@ Mark a line [PUBLISHED] when it's posted. Format: date | status | channel | topi
 2026-12-10 | QUEUED | WonderToon AI | Cold air kills ~42% of nose's antiviral decoy vesicles (JACI 2022) [2026-12-10-b-cold-nose-shield] | Does Cold Air Really Give You a Cold?
 2026-12-10 | QUEUED | WonderToon AI | Sugar doesn't make kids hyper; parents' expectations do (JAMA 1995 meta-analysis; Hoover & Milich 1994) [2026-12-11-a-sugar-hyper-myth] | Does Sugar Really Make Kids Hyper?
 2026-12-11 | QUEUED | WonderToon AI | Winter adds ~30 min REM sleep (Seidler et al., Front Neurosci 2023) | Why Do You Sleep More in Winter?
+2026-12-12 | QUEUED | WonderToon AI | Shivering 10-15 min raises irisin like 1 h cycling (Lee et al., NIH, Cell Metab 2014; PMID 24506871) [2026-12-12-a-shiver-workout] | Can Shivering Work Like a Workout?
