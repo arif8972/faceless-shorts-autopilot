@@ -69,3 +69,4 @@
 2026-12-10 23:41 IST | summary | daily summary email | sent
 2026-12-11 07:48 IST | morning | publish 2026-12-10-b-cold-nose-shield youtube | ok X40WkaiZ3sQ
 2026-12-11 07:53 IST | morning | publish 2026-12-10-b-cold-nose-shield instagram | ok 18140156755659320 (still-processing wait + 1 retry)
+2026-12-11 07:55 IST | morning | publish 2026-12-10-b-cold-nose-shield facebook | ok 3028793117473263
