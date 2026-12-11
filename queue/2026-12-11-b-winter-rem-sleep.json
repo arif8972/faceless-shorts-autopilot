@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-11-b-winter-rem-sleep",
+  "topic": "People get about 30 more minutes of REM sleep in winter than in spring: year-long sleep-lab study of 188 patients in Berlin (Seidler et al., Frontiers in Neuroscience 2023)",
+  "title": "Why Do You Sleep More in Winter?",
+  "hooks": [
+    {"text": "Why do you sleep more in winter?", "style": "question"},
+    {"text": "Winter adds 30 minutes of dream sleep.", "style": "shock-stat"},
+    {"text": "Your winter sleepiness isn't laziness.", "style": "myth-bust"}
+  ],
+  "hook_style": "question",
+  "category": "brain-mind",
+  "structure": "hook-facts-loop",
+  "experiment": "pace-1",
+  "length_scale": 0.95,
+  "lines": [
+    {"text": "Why do you sleep more in winter?", "mood": "sleepy", "prop": "😴", "highlight": ["SLEEP", "WINTER?"]},
+    {"text": "Scientists checked 188 people's sleep in a lab across a whole year.", "mood": "neutral", "prop": "🔬", "pill": "188 PEOPLE", "highlight": ["188", "YEAR."]},
+    {"text": "In winter, they got about 30 more minutes of REM sleep.", "mood": "shock", "prop": "⏰", "pill": "+30 MIN REM", "pill_color": "red", "highlight": ["30", "REM"]},
+    {"text": "REM is the dream stage that helps your brain sort memories and moods.", "scene": "dark", "mood": "neutral", "prop": "🧠", "pill": "DREAM SLEEP", "highlight": ["DREAM", "MEMORIES"]},
+    {"text": "The researchers think we may need more sleep each winter.", "scene": "dark", "mood": "worried", "prop": "🌙", "highlight": ["MORE", "SLEEP"]},
+    {"text": "So that winter sleepiness? Your brain wants more dreams.", "mood": "happy", "prop": "💤", "highlight": ["WINTER", "DREAMS."]}
+  ],
+  "caption": "In a year-long sleep-lab study, people got about 30 more minutes of dream (REM) sleep in winter. 😴🌙\nDo you sleep more in winter? 👇",
+  "youtube_description": "Feeling extra sleepy this winter? A 2023 study from Berlin looked at sleep-lab recordings of 188 patients across a full year. In winter they got about 30 more minutes of REM sleep (the dream stage linked to memory and emotional processing) than in spring, and total sleep tended to be longer too (up to an hour, though that difference was not statistically significant). The participants had sleep problems, so the result still needs to be repeated in healthy people, but the researchers suggest we may need to adjust our sleep to the season.\nSource: Seidler et al., Frontiers in Neuroscience, 2023 (doi:10.3389/fnins.2023.1105233).",
+  "hashtags": ["#shorts", "#sleep", "#winter", "#brain", "#dreams", "#science", "#didyouknow", "#health"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/36875666/", "https://doi.org/10.3389/fnins.2023.1105233"]
+}

@@ -67,6 +67,12 @@
      1530,
      15,
      1
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1530,
+     15,
+     1
     ]
    ],
    "checkpoints": {
@@ -162,6 +168,12 @@
      1460,
      14,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1460,
+     14,
+     0
     ]
    ],
    "checkpoints": {
@@ -254,6 +266,12 @@
     ],
     [
      "2026-12-10T13:28:20Z",
+     1386,
+     6,
+     0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
      1386,
      6,
      0
@@ -359,6 +377,12 @@
      1226,
      9,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1226,
+     9,
+     0
     ]
    ],
    "checkpoints": {
@@ -449,6 +473,12 @@
      938,
      7,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     938,
+     7,
+     0
     ]
    ],
    "checkpoints": {
@@ -530,6 +560,12 @@
     [
      "2026-12-10T13:28:20Z",
      1043,
+     14,
+     0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1044,
      14,
      0
     ]
@@ -615,6 +651,12 @@
      793,
      6,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     801,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -686,6 +728,12 @@
      1068,
      10,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1074,
+     10,
+     0
     ]
    ],
    "checkpoints": {
@@ -694,6 +742,12 @@
      "likes": 8,
      "comments": 0,
      "age_h": 24.0
+    },
+    "72h": {
+     "views": 1074,
+     "likes": 10,
+     "comments": 0,
+     "age_h": 72.1
     }
    },
    "vid": "2026-12-07-b-random-bedtime-heart",
@@ -751,6 +805,12 @@
      1028,
      6,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1027,
+     6,
+     0
     ]
    ],
    "checkpoints": {
@@ -759,6 +819,12 @@
      "likes": 5,
      "comments": 0,
      "age_h": 24.0
+    },
+    "72h": {
+     "views": 1027,
+     "likes": 6,
+     "comments": 0,
+     "age_h": 72.0
     }
    },
    "vid": "2026-12-08-a-brain-energy",
@@ -810,6 +876,12 @@
      918,
      5,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1040,
+     5,
+     0
     ]
    ],
    "checkpoints": {
@@ -857,6 +929,12 @@
      980,
      15,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     980,
+     15,
+     0
     ]
    ],
    "checkpoints": {
@@ -898,9 +976,22 @@
      1008,
      13,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     1029,
+     13,
+     0
     ]
    ],
-   "checkpoints": {},
+   "checkpoints": {
+    "24h": {
+     "views": 1029,
+     "likes": 13,
+     "comments": 0,
+     "age_h": 24.1
+    }
+   },
    "vid": "2026-12-09-b-winter-heart",
    "published_at": "2026-12-10T02:18:30Z",
    "features": {
@@ -926,6 +1017,12 @@
      6,
      0,
      0
+    ],
+    [
+     "2026-12-11T02:22:38Z",
+     478,
+     7,
+     0
     ]
    ],
    "checkpoints": {},
@@ -946,6 +1043,34 @@
     "publish_hour_ist": 18
    },
    "title": "Why Don't You Notice Blinking?"
+  },
+  "X40WkaiZ3sQ": {
+   "snaps": [
+    [
+     "2026-12-11T02:22:38Z",
+     0,
+     0,
+     0
+    ]
+   ],
+   "checkpoints": {},
+   "vid": "2026-12-10-b-cold-nose-shield",
+   "published_at": "2026-12-11T02:18:11Z",
+   "features": {
+    "topic": "Cold air weakens the nose's antiviral defence: cells release billions of extracellular vesicles (decoy bubbles) that trap viruses, and a ~5 C drop in nasal temperature kills nearly 42% of them (Huang, Bleier et al., Journal of Allergy and Clinical Immunology, 2022)",
+    "category": "body-myth",
+    "hook_style": "question",
+    "hook": "Does cold air really make you catch a cold?",
+    "structure": "hook-facts-loop",
+    "words": 62,
+    "lines": 6,
+    "length_scale": 0.95,
+    "dark_scenes": 2,
+    "pills": 4,
+    "experiment": "hook-style-1",
+    "publish_hour_ist": 7
+   },
+   "title": "Does Cold Air Really Give You a Cold?"
   }
  },
  "audience": {},
