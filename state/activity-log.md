@@ -79,3 +79,4 @@
 2026-12-11 18:54 IST | evening | queued 2026-12-12-a-shiver-workout (question hook, body-habit, pace-1 0.88) | check_spec OK
 2026-12-11 18:58 IST | evening | report + memory updated; 3 notices sent; render in progress | ok
 2026-12-11 19:00 IST | evening | render shiver-workout | success, release ready
+2026-12-11 23:41 IST | summary | daily summary email | sent (6 published, 0 failed)
