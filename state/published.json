@@ -301,10 +301,16 @@
           "post_id": "18140156755659320",
           "url": "https://www.instagram.com/wondertoonai_world/",
           "at": "2026-12-11T02:21:40Z"
+        },
+        "facebook": {
+          "post_id": "3028793117473263",
+          "url": "https://www.facebook.com/1355663054306856/videos/3028793117473263",
+          "at": "2026-12-11T02:22:05Z"
         }
       },
       "notified": {
-        "youtube:ok": "2026-12-11T02:18:15Z"
+        "youtube:ok": "2026-12-11T02:18:15Z",
+        "instagram:ok": "2026-12-11T02:22:05Z"
       },
       "errors": []
     }
