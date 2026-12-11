@@ -76,3 +76,4 @@
 2026-12-11 18:53 IST | evening | publish 2026-12-11-a-sugar-hyper-myth instagram | ok 18140383993668923 (after still-processing wait + 1 retry)
 2026-12-11 18:54 IST | evening | publish 2026-12-11-a-sugar-hyper-myth facebook | ok 1861702004873737
 2026-12-11 18:55 IST | evening | 3 email notices sent | ok
+2026-12-11 19:05 IST | evening | queued 2026-12-12-a-shiver-workout (question hook, body-habit, pace-1 0.88) | check_spec OK

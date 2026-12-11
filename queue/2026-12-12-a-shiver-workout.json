@@ -1,0 +1,27 @@
+{
+  "id": "2026-12-12-a-shiver-workout",
+  "topic": "10-15 minutes of shivering raised the exercise hormone irisin about as much as an hour of moderate cycling (Lee et al., NIH, Cell Metabolism 2014)",
+  "title": "Can Shivering Work Like a Workout?",
+  "hooks": [
+    {"text": "Can shivering work like a workout?", "style": "question"},
+    {"text": "15 minutes shivering, like an hour of cycling.", "style": "shock-stat"},
+    {"text": "Shivering isn't just your body suffering.", "style": "myth-bust"}
+  ],
+  "hook_style": "question",
+  "category": "body-habit",
+  "structure": "hook-facts-loop",
+  "experiment": "pace-1",
+  "length_scale": 0.88,
+  "lines": [
+    {"text": "Can shivering work like a workout?", "mood": "shock", "prop": "🥶", "highlight": ["SHIVERING", "WORKOUT?"]},
+    {"text": "When you get cold, your muscles twitch super fast to make heat.", "mood": "worried", "prop": "❄️", "pill": "MUSCLE TWITCHES", "highlight": ["MUSCLES", "HEAT."]},
+    {"text": "NIH scientists found 10 to 15 minutes of shivering raised a hormone called irisin.", "mood": "neutral", "prop": "🔬", "pill": "10-15 MIN", "highlight": ["10", "IRISIN."]},
+    {"text": "About as much as a full hour of cycling.", "mood": "shock", "prop": "🚴", "pill": "= 1 HOUR BIKE", "pill_color": "red", "highlight": ["HOUR", "CYCLING."]},
+    {"text": "Irisin switches on brown fat, which burns energy just to keep you warm.", "scene": "dark", "mood": "neutral", "prop": "🔥", "pill": "BROWN FAT", "highlight": ["BROWN", "BURNS"]},
+    {"text": "So yes, shivering is a mini workout. Just don't skip the gym.", "mood": "happy", "prop": "💪", "highlight": ["MINI", "WORKOUT."]}
+  ],
+  "caption": "In an NIH study, 10-15 minutes of shivering raised the exercise hormone irisin about as much as an hour of cycling. 🥶🚴\nWould you swap the gym for the cold? 👇",
+  "youtube_description": "Shivering is your muscles contracting rapidly to make heat. In a 2014 NIH study published in Cell Metabolism, volunteers exposed to cold released irisin, a hormone muscles also release during exercise, in proportion to how hard they shivered. About 10 to 15 minutes of shivering raised irisin roughly as much as an hour of moderate exercise on a stationary bike. Irisin (with FGF21) helps activate brown fat, which burns energy to produce heat. It's a fascinating link between cold and exercise, but it doesn't replace the many other benefits of a real workout.\nSource: Lee et al., Cell Metabolism, 2014 (doi:10.1016/j.cmet.2013.12.017).",
+  "hashtags": ["#shorts", "#shivering", "#winter", "#fitness", "#brownfat", "#science", "#didyouknow", "#health"],
+  "sources": ["https://pubmed.ncbi.nlm.nih.gov/24506871/", "https://doi.org/10.1016/j.cmet.2013.12.017"]
+}
