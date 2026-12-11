@@ -47,7 +47,7 @@ Times are IST (Asia/Kolkata).
 
 ## Pending
 - 11 Dec evening run: sugar-hyper-myth on all 3 (YT hDQN-8yBDRA, IG 18140383993668923 after still-processing wait + 1 retry, FB 1861702004873737). Next run 12 Dec morning: 2026-12-11-b-winter-rem-sleep (rendered, release ready) YouTube, Instagram, Facebook.
-- Queued 2026-12-12-a-shiver-workout (question hook, body-habit, experiment pace-1 0.88, PMID 24506871 verified); render started 6:53 PM 11 Dec. Queue still one slot behind.
+- Queued 2026-12-12-a-shiver-workout (question hook, body-habit, experiment pace-1 0.88, PMID 24506871 verified); rendered OK 11 Dec 6:55 PM, release ready. Queue still one slot behind.
 - Zapier usage.json at 86 for Dec after this run (~6 calls per run). Switch Instagram/Facebook to meta_fallback.sh at 95+ (likely from the 12 Dec evening run).
 - Newest YouTube videos start slower (blink 552 at 24 h, cold-nose 250 at 11 h vs ~1,000 before). Watch it.
 - On a YouTube upload timeout, check playlistItems (uploads playlist UUcalQfueS_fEg7jTnK4-F_g, maxResults 4) before retrying.
